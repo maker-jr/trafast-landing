@@ -56,7 +56,7 @@ describe("the receipt check page", () => {
     expect(screen.getByText("Ada O.")).toBeInTheDocument();
     expect(screen.getByText("Musa B.")).toBeInTheDocument();
 
-    const box = screen.getByLabelText("Receipt code");
+    const box = screen.getByLabelText("Check code or Reference");
     await userEvent.clear(box);
     await userEvent.type(box, "made-up-code");
     await userEvent.click(screen.getByRole("button", { name: "Check" }));
@@ -66,6 +66,11 @@ describe("the receipt check page", () => {
     expect(urlOf(fetch, 1)).toMatch(/\/api\/receipts\/made-up-code\/check$/);
   });
 
+  it("says which code on the slip to type", () => {
+    renderAt("/check");
+    expect(screen.getByText(/the code labelled Check code or Reference/)).toBeInTheDocument();
+  });
+
   it("reads the receipt code from the path segment the QR code holds", async () => {
     const fetch = stubFetch(async () => answer(VALID));
     renderAt("/check/Ab_9-xY");
@@ -73,7 +78,7 @@ describe("the receipt check page", () => {
     await screen.findByText("This receipt is real.");
     expect(fetch).toHaveBeenCalledTimes(1);
     expect(urlOf(fetch)).toMatch(/\/api\/receipts\/Ab_9-xY\/check$/);
-    expect(screen.getByLabelText("Receipt code")).toHaveValue("Ab_9-xY");
+    expect(screen.getByLabelText("Check code or Reference")).toHaveValue("Ab_9-xY");
   });
 
   it("a network error says it could not check, never that the receipt is unknown", async () => {
@@ -122,7 +127,7 @@ describe("the receipt check page", () => {
     const fetch = stubFetch(async () => answer(VALID));
     renderAt("/check");
 
-    await userEvent.type(screen.getByLabelText("Receipt code"), "https://trafast.co/check/rcpt_8Fq2");
+    await userEvent.type(screen.getByLabelText("Check code or Reference"), "https://trafast.co/check/rcpt_8Fq2");
     await userEvent.click(screen.getByRole("button", { name: "Check" }));
 
     await screen.findByText("This receipt is real.");

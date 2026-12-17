@@ -119,12 +119,12 @@ export default function CheckPage() {
           Is this receipt real?
         </h1>
         <p style={{ margin: "22px 0 0", fontSize: 19, lineHeight: 1.5, fontWeight: 600, color: "#6E6459" }}>
-          Type the code printed on a Trafast receipt, or scan its QR code with your camera.
+          Type the code labelled Check code or Reference on a Trafast receipt, or scan its QR code with your camera.
         </p>
 
         <form onSubmit={onSubmit} style={{ marginTop: 36, display: "flex", gap: 12, flexWrap: "wrap" }}>
           <label htmlFor="receipt-code" style={{ flexBasis: "100%", fontSize: 15, fontWeight: 800, color: "#6E6459" }}>
-            Receipt code
+            Check code or Reference
           </label>
           <input
             id="receipt-code"
