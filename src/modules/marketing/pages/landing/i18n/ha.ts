@@ -80,10 +80,10 @@ export const ha: Dict = {
     sub: "Tura, karɓa da biyan kuɗaɗe kamar kullum. Sannan ka biya kowa ido da ido, nan take, ba tare da network kwata-kwata.",
     f0: "Tura zuwa kowane banki. Karɓa daga kowa.",
     f1: "Kuɗaɗe, katin waya, kowane QR. Kamar kullum.",
-    f2: "Biya ido da ido. Nan take. Babu buƙatar network.",
+    f2: "Biya ido da ido. Nan take. Babu buƙatar intanet.",
     line: "Ga yadda mafi kyau yake.",
     a0: "Ba sauran yawo neman network.",
-    a1: "Ba sauran alert na ƙarya. Idan ya ce an biya, an biya.",
+    a1: "Ba sauran alert na ƙarya. Idan ya ce Paid, kuɗin sun tafi.",
     a2: "Ba sauran “an cire amma ba a saka ba”.",
     a3: "Ba sauran “data ta ƙare”.",
     a4: "Ba sauran tsayar da layi yayin da ka ke jiran netwok.",
@@ -95,7 +95,7 @@ export const ha: Dict = {
     beats: [
       [
         "Wayarka ta wuce binciken tsaro.",
-        "Yayin da kake kan intanet, Trafast na gudanar da tsauraran binciken tsaro a wayarka da kanta. Da ta wuce, an ba ta izinin biya har zuwa iyaka mai aminci, ko ba network kwata-kwata.",
+        "Yayin da kake kan intanet, Trafast na gudanar da tsauraran binciken tsaro a wayarka da kanta. Da ta wuce, ana ajiye har zuwa ₦20,000 daga balance ɗinka a kanta, don ka iya biya ko da babu intanet a wayoyin biyu.",
       ],
       [
         "Idan network ya yi rauni, ko ya ɓace.",
@@ -123,7 +123,7 @@ export const ha: Dict = {
     h2: "Kai kaɗai za ka ce eh.",
     b2: "Kowane biya na buƙatar PIN ɗin biyanka, kuma fuskarka ko yatsanka na iya saka shi maka. Tsaro mafi ƙarfi a wayarka ke kare shi. Babu wanda zai iya ba da izinin biya. Har da mu.",
     h3: "Kuɗin ka, a banki.",
-    b3: "Trafast ba ya riƙe kuɗin ka. Suna cikin asusu mai sunan ka a banki mai lasisi, kamar kowane asusun banki na Najeriya da kake da shi.",
+    b3: "Banki abokiyar tarayya mai lasisi ne ke riƙe balance ɗinka. Yana ajiye kuɗin abokan cinikin Trafast tare, kuma bayananmu suna nuna daidai nawa ne naka, har zuwa kobo.",
   },
   biz: {
     eyebrow: "Trafast don Kasuwanci",
@@ -150,7 +150,7 @@ export const ha: Dict = {
       ],
       [
         "Ta yaya yake aiki ba tare da intanet ba kwata-kwata?",
-        "Yayin da kake kan intanet, Trafast na yi wa wayarka binciken tsaro ta ba ta izinin biya har zuwa iyaka mai aminci. Idan network ya ɓace, kana biya daga wayarka zuwa tasu kai tsaye. Babu buƙatar intanet a wannan lokaci.",
+        "Yayin da kake kan intanet, Trafast na ajiye har zuwa ₦20,000 daga balance ɗinka a wayarka. Idan babu intanet a wayoyin biyu, kana biya daga waɗannan kuɗin, kai tsaye daga wayarka zuwa tasu. Babu buƙatar intanet a wannan lokaci.",
       ],
       [
         "Ɗayan ma yana buƙatar Trafast?",
@@ -166,15 +166,15 @@ export const ha: Dict = {
       ],
       [
         "Idan wayata ta ɓace fa?",
-        "Kowane biya na buƙatar PIN ɗin biyanka, don haka wanda ke riƙe da wayarka ba zai iya biya ba tare da shi ba. Kulle asusunka daga wata na’ura da zarar ka lura. Kuɗin da aka ajiye a wayar da ta ɓace za su dawo cikin balance ɗinka cikin kwana biyu.",
+        "Kowane biya na buƙatar PIN ɗin biyanka, don haka wanda ke riƙe da wayarka ba zai iya biya ba tare da shi ba. Gaya mana ta hanyar tallafi da zarar ka lura, kuma za mu taimake ka ka dakatar da asusun. Kuɗin da aka ajiye a wayar da ta ɓace za su dawo cikin balance ɗinka cikin kwana biyu.",
       ],
       [
         "Kuɗina suna da tsaro?",
-        "Eh. Banki mai lasisi ke riƙe su a asusu mai sunan ka, kuma tsaro mafi ƙarfi a wayarka ke kare kowane biya.",
+        "Eh. Banki abokiyar tarayya mai lasisi ke riƙe su, kuma kowane biya na buƙatar PIN ɗin biyanka, tsaro mafi ƙarfi a wayarka kuma ke kare shi.",
       ],
       [
         "Akwai kuɗin sabis?",
-        "Biyan ido da ido tsakanin masu Trafast kyauta ne. Turawa zuwa wasu bankuna na bin kuɗin banki na yau da kullum, wanda muke nuna maka koyaushe kafin ka tura.",
+        "Biyan ido da ido tsakanin masu Trafast kyauta ne. Turawa zuwa wasu bankuna, da wasu kuɗaɗe, na da ƙaramin kuɗin Trafast tare da VAT, kuma koyaushe muna nuna maka jimillar kafin ka tura.",
       ],
     ],
   },

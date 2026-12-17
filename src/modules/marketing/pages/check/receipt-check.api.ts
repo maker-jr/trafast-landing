@@ -15,7 +15,8 @@ export type CheckOutcome =
 
 /**
  * Blank means the same origin, which is only right when something in front of
- * the site forwards `/api/receipts` to the backend.
+ * the site forwards `/api/receipts` to the backend. A Netlify build refuses a
+ * blank one (vite.config.ts).
  */
 const API_BASE = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
 
@@ -47,7 +48,12 @@ export async function checkReceipt(code: string): Promise<CheckOutcome> {
   if (response.status === 429) return { kind: "error", reason: "busy" };
   if (!response.ok) return { kind: "error", reason: "server" };
 
-  const body = (await response.json().catch(() => null)) as Record<string, unknown> | null;
+  // The backend wraps every answer as { success: true, data }.
+  const envelope = (await response.json().catch(() => null)) as Record<string, unknown> | null;
+  const body =
+    envelope?.success === true && typeof envelope.data === "object" && envelope.data !== null
+      ? (envelope.data as Record<string, unknown>)
+      : null;
   if (body?.status === "unknown") return { kind: "unknown" };
   if (
     body?.status === "valid" &&

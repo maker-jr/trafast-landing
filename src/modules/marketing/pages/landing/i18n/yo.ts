@@ -80,10 +80,10 @@ export const yo: Dict = {
     sub: "Fi ránṣẹ́, gbà, kí o sì san owó ìnáwó bí ìgbà gbogbo. Lẹ́yìn náà san owó fún ẹnikẹ́ni ní ojúkojú, lẹ́sẹ̀kẹsẹ̀, láìsí nẹ́tíwọ́ọ̀kì rárá.",
     f0: "Fi ránṣẹ́ sí báńkì èyíkéyìí. Gbà láti ọwọ́ ẹnikẹ́ni.",
     f1: "Owó ìnáwó, káàdì fóònù, QR èyíkéyìí. Bí ìgbà gbogbo.",
-    f2: "Sanwó ní ojúkojú. Lẹ́sẹ̀kẹsẹ̀. Kò nílò nẹ́tíwọ́ọ̀kì.",
+    f2: "Sanwó ní ojúkojú. Lẹ́sẹ̀kẹsẹ̀. Kò nílò ayélujára.",
     line: "Èyí ni bí ohun tí ó dára jù ṣe rí.",
     a0: "Kò sí rìn kiri mọ́ láti wá nẹ́tíwọ́ọ̀kì.",
-    a1: "Kò sí alert èké mọ́. Tí ó bá sọ pé a ti sanwó, a ti sanwó.",
+    a1: "Kò sí alert èké mọ́. Tí ó bá sọ pé Paid, owó náà ti lọ.",
     a2: "Kò sí “wọ́n yọ owó ṣùgbọ́n kò wọlé” mọ́.",
     a3: "Kò sí “data mi ti tán” mọ́.",
     a4: "Kò sí dídúró lórí ìlà mọ́ nígbà tí ohun kan ń yí.",
@@ -95,7 +95,7 @@ export const yo: Dict = {
     beats: [
       [
         "Fóònù rẹ kọjá àyẹ̀wò ààbò.",
-        "Nígbà tí o wà lórí ayélujára, Trafast fúnra rẹ̀ ń ṣe àyẹ̀wò ààbò tí ó le lórí fóònù rẹ. Tí ó bá kọjá, a ti fún un láṣẹ láti sanwó títí dé ààlà tí ó ní ààbò, kódà láìsí nẹ́tíwọ́ọ̀kì rárá.",
+        "Nígbà tí o wà lórí ayélujára, Trafast fúnra rẹ̀ ń ṣe àyẹ̀wò ààbò tí ó le lórí fóònù rẹ. Tí ó bá kọjá, a máa fi títí dé ₦20,000 nínú balance rẹ pamọ́ sórí rẹ̀, kí o lè sanwó kódà nígbà tí kò sí ayélujára lórí fóònù méjèèjì.",
       ],
       [
         "Nígbà tí nẹ́tíwọ́ọ̀kì bá lọ sílẹ̀, tàbí tí ó bá lọ pátápátá.",
@@ -119,11 +119,11 @@ export const yo: Dict = {
     head: "Ààbò. Ní gbogbo ìgbà.",
     sub: "Ìwọ, fóònù rẹ, àti báńkì tí ó ní ìwé-àṣẹ ni ó ń dáàbò bò ọ́.",
     h1: "Fóònù méjì. Ìwé-ẹ̀rí kan.",
-    b1: "Gbogbo owó ojúkojú ni a ń kọ sílẹ̀ lórí fóònù méjèèjì ní àsìkò kan náà. Kò sí screenshot láti gbàgbọ́, kò sí alert láti dúró de. Ẹ̀yin méjèèjì ń rí ohun kan náà.",
+    b1: "Gbogbo ìsanwó ojúkojú ni a ń kọ sílẹ̀ lórí fóònù méjèèjì ní àsìkò kan náà. Kò sí screenshot láti gbàgbọ́, kò sí alert láti dúró de. Ẹ̀yin méjèèjì ń rí ohun kan náà.",
     h2: "Ìwọ nìkan ló lè sọ bẹ́ẹ̀ni.",
-    b2: "Gbogbo owó nílò PIN ìsanwó rẹ, ojú rẹ tàbí ìka rẹ sì lè tẹ̀ ẹ́ sí i fún ọ. Ààbò tó lágbára jù nínú fóònù rẹ ń dáàbò bò ó. Kò sí ẹlòmíràn tí ó lè fọwọ́ sí owó. Kódà àwa.",
+    b2: "Gbogbo ìsanwó nílò PIN ìsanwó rẹ, ojú rẹ tàbí ìka rẹ sì lè tẹ̀ ẹ́ sí i fún ọ. Ààbò tó lágbára jù nínú fóònù rẹ ń dáàbò bò ó. Kò sí ẹlòmíràn tí ó lè fọwọ́ sí ìsanwó. Kódà àwa.",
     h3: "Owó rẹ, nínú báńkì.",
-    b3: "Trafast kì í di owó rẹ mú. Ó wà nínú àkáǹtì tí ó ní orúkọ rẹ nínú báńkì tí ó ní ìwé-àṣẹ, bí àkáǹtì báńkì Nàìjíríà mìíràn tí o ní.",
+    b3: "Báńkì alábàáṣiṣẹ́pọ̀ tí ó ní ìwé-àṣẹ ni ó ń tọ́jú balance rẹ. Ó ń tọ́jú owó àwọn oníbàárà Trafast pọ̀, àkọsílẹ̀ wa sì ń fi iye tí ó jẹ́ tìrẹ hàn gẹ́lẹ́, títí dé kọ́bọ̀.",
   },
   biz: {
     eyebrow: "Trafast fún Iṣowo",
@@ -150,7 +150,7 @@ export const yo: Dict = {
       ],
       [
         "Báwo ni ó ṣe ń ṣiṣẹ́ láìsí ayélujára rárá?",
-        "Nígbà tí o wà lórí ayélujára, Trafast ń ṣe àyẹ̀wò ààbò lórí fóònù rẹ ó sì fún un láṣẹ láti sanwó títí dé ààlà tí ó ní ààbò. Tí nẹ́tíwọ́ọ̀kì bá lọ, o sanwó láti fóònù rẹ sí tiwọn tààrà. Kò nílò ayélujára ní àsìkò yẹn.",
+        "Nígbà tí o wà lórí ayélujára, Trafast ń fi títí dé ₦20,000 nínú balance rẹ pamọ́ sórí fóònù rẹ. Nígbà tí kò sí ayélujára lórí fóònù méjèèjì, o máa sanwó láti owó yẹn, tààrà láti fóònù rẹ sí tiwọn. Kò nílò ayélujára ní àsìkò yẹn.",
       ],
       [
         "Ṣé ẹni kejì náà nílò Trafast?",
@@ -166,15 +166,15 @@ export const yo: Dict = {
       ],
       [
         "Tí mo bá pàdánù fóònù mi ńkọ́?",
-        "Gbogbo owó nílò PIN ìsanwó rẹ, nítorí náà ẹni tí ó mú fóònù rẹ kò lè sanwó láìsí i. Tì àkáǹtì rẹ láti ẹ̀rọ mìíràn ní kété tí o bá kíyèsí. Owó tí a fi pamọ́ sórí fóònù tí ó sọnù yóò padà sí balance rẹ láàárín ọjọ́ méjì.",
+        "Gbogbo ìsanwó nílò PIN ìsanwó rẹ, nítorí náà ẹni tí ó mú fóònù rẹ kò lè sanwó láìsí i. Sọ fún wa nípasẹ̀ ìrànlọ́wọ́ ní kété tí o bá kíyèsí, a ó sì ràn ọ́ lọ́wọ́ láti dá àkáǹtì náà dúró. Owó tí a fi pamọ́ sórí fóònù tí ó sọnù yóò padà sí balance rẹ láàárín ọjọ́ méjì.",
       ],
       [
         "Ṣé owó mi ní ààbò?",
-        "Bẹ́ẹ̀ni. Báńkì tí ó ní ìwé-àṣẹ ni ó ń tọ́jú rẹ̀ nínú àkáǹtì tí ó ní orúkọ rẹ, ààbò tó lágbára jù nínú fóònù rẹ sì ń dáàbò bo gbogbo owó.",
+        "Bẹ́ẹ̀ni. Báńkì alábàáṣiṣẹ́pọ̀ tí ó ní ìwé-àṣẹ ni ó ń tọ́jú rẹ̀, gbogbo ìsanwó sì nílò PIN ìsanwó rẹ, ààbò tó lágbára jù nínú fóònù rẹ sì ń dáàbò bò ó.",
       ],
       [
         "Ṣé owó iṣẹ́ wà?",
-        "Owó ojúkojú láàárín àwọn olùlò Trafast jẹ́ ọ̀fẹ́. Ìfiránṣẹ́ sí báńkì mìíràn ń tẹ̀lé owó iṣẹ́ báńkì déédéé, tí a máa ń fi hàn ọ́ nígbà gbogbo kí o tó fi ránṣẹ́.",
+        "Ìsanwó ojúkojú láàárín àwọn olùlò Trafast jẹ́ ọ̀fẹ́. Ìfiránṣẹ́ sí báńkì mìíràn, àti àwọn owó ìnáwó kan, ní owó iṣẹ́ Trafast kékeré pẹ̀lú VAT, a sì máa ń fi àpapọ̀ rẹ̀ hàn ọ́ nígbà gbogbo kí o tó fi ránṣẹ́.",
       ],
     ],
   },

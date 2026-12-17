@@ -92,7 +92,7 @@ const SECTIONS: LegalSection[] = [
     ],
     items: [
       "We pay these without a person’s check up to ₦100,000 for each receiver in 30 days, and ₦100,000 for each payer in total.",
-      "Beyond those amounts, or when our checks flag a payment, a person reviews it within one working day. Until then it shows as Pending, and nothing is added to a balance until it is approved.",
+      "Beyond those amounts, when our reserve is short, or when our checks flag a payment, a person reviews it within one working day. Until then it shows as Pending, and nothing is added to a balance until it is approved.",
       "The payer’s account is suspended, their money on the phone is cancelled, and we recover what we paid from any balance they hold.",
     ],
   },
@@ -100,7 +100,7 @@ const SECTIONS: LegalSection[] = [
     id: "lost",
     title: "If a phone is lost, stolen or signed out",
     paras: [
-      "Every payment needs your payment PIN, so someone holding your phone cannot pay without it. Tell us at once, or lock the account yourself from another device.",
+      "Every payment needs your payment PIN, so someone holding your phone cannot pay without it. Tell us the moment you notice, through support, and we will help you stop the account.",
     ],
     items: [
       "Money set aside on a lost phone comes back to your balance by its deadline, at most two days after it was set aside.",
@@ -160,7 +160,7 @@ export default function OfflineTermsPage() {
         },
         {
           title: "Go online by the deadline.",
-          body: "Paid with no internet on either phone? It joins your balance when the payment reaches us, within one to two days.",
+          body: "Paid with no internet on either phone? It joins your balance once the payment reaches us. Go online before the deadline your app shows, which falls one to two days after the payment.",
         },
       ]}
       sections={SECTIONS}

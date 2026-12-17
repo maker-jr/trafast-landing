@@ -19,7 +19,7 @@ const SECTIONS: LegalSection[] = [
     title: "Where your money is",
     paras: [
       "Trafast is a payment service, not a bank. Your balance is held at our partner bank, a licensed bank in Nigeria.",
-      "You get an account number in your own name for paying money in. Money you send to it lands at the partner bank.",
+      "You get an account number to receive money. Money sent to it lands at the partner bank.",
       "The bank keeps Trafast customers’ money together in one account. Our records show exactly how much of it is yours, to the kobo.",
     ],
   },
@@ -28,8 +28,8 @@ const SECTIONS: LegalSection[] = [
     title: "How we check it is there",
     paras: ["We check that the money is there, rather than assume it."],
     items: [
-      "Every 10 minutes, we compare what the bank holds with what our records say it should hold.",
-      "If the bank holds less, we are alerted at once. If the gap is more than ₦50,000, we stop money leaving Trafast by transfer or bill until it is put right.",
+      "We regularly compare what the bank holds with what our records say it should hold.",
+      "If the bank holds less, we are alerted, and a large gap can pause transfers and bills until it is put right.",
       "No balance can go below zero, or below the money set aside from it. Our system refuses any payment that would break that rule.",
     ],
   },

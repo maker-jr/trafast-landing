@@ -23,7 +23,7 @@ const SECTIONS: LegalSection[] = [
     id: "who",
     title: "Who we are",
     paras: [
-      "Trafast is operated by Trafast Technologies Ltd, registered in Abuja, Nigeria. We are a payment service, not a bank. Your balance is held at our licensed partner bank. You get an account number in your own name for paying money in. The bank keeps Trafast customers’ money together, and our records show exactly how much of it is yours. The Deposit protection page explains this in full.",
+      "Trafast is operated by Trafast Technologies Ltd, registered in Abuja, Nigeria. We are a payment service, not a bank. Your balance is held at our licensed partner bank. You get an account number to receive money. The bank keeps Trafast customers’ money together, and our records show exactly how much of it is yours. The Deposit protection page explains this in full.",
       "Using the app means you accept these terms. If you do not accept them, do not use the app, and tell us why, because that is useful to us.",
     ],
   },
@@ -86,7 +86,7 @@ const SECTIONS: LegalSection[] = [
     items: [
       "Keep your PIN to yourself. Not your spouse, not your staff, not someone claiming to be from Trafast. We will never ask for it.",
       "Every payment needs your payment PIN. Your face or fingerprint can enter it for you, so use your own, and no one else’s, on the phone you pay with.",
-      "Tell us immediately if your phone is lost or stolen, or if you see a payment you did not make. You can lock the account yourself from another device.",
+      "Tell us immediately if your phone is lost or stolen, or if you see a payment you did not make. Tell us through support, and we will help you stop the account.",
       "A payment approved with your PIN or your biometric is treated as yours. If you shared them, we may not be able to recover the money.",
       "Five wrong payment PINs pause payments for 30 minutes. Ten within a day stop payments until you reset your payment PIN, which needs your sign-in PIN and a code we send by SMS.",
       "After you reset your payment PIN, paying without internet pauses for 12 hours. Payments with internet work straight away.",

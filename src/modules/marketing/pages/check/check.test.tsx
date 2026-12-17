@@ -19,6 +19,9 @@ const json = (body: unknown, status = 200) =>
     headers: { "content-type": "application/json" },
   });
 
+/** What the backend's ResponseTransformInterceptor sends: { success: true, data }. */
+const answer = (data: unknown) => json({ success: true, data });
+
 function stubFetch(...answers: Array<() => Promise<Response>>) {
   const fetch = vi.fn<typeof globalThis.fetch>();
   for (const answer of answers) fetch.mockImplementationOnce(answer);
@@ -42,8 +45,8 @@ const urlOf = (fetch: ReturnType<typeof stubFetch>, call = 0) => String(fetch.mo
 describe("the receipt check page", () => {
   it("the check page shows a valid receipt and an unknown one", async () => {
     const fetch = stubFetch(
-      async () => json(VALID),
-      async () => json({ status: "unknown" }),
+      async () => answer(VALID),
+      async () => answer({ status: "unknown" }),
     );
     renderAt("/check/rcpt_8Fq2");
 
@@ -64,7 +67,7 @@ describe("the receipt check page", () => {
   });
 
   it("reads the receipt code from the path segment the QR code holds", async () => {
-    const fetch = stubFetch(async () => json(VALID));
+    const fetch = stubFetch(async () => answer(VALID));
     renderAt("/check/Ab_9-xY");
 
     await screen.findByText("This receipt is real.");
@@ -76,7 +79,7 @@ describe("the receipt check page", () => {
   it("a network error says it could not check, never that the receipt is unknown", async () => {
     stubFetch(
       () => Promise.reject(new TypeError("Failed to fetch")),
-      async () => json(VALID),
+      async () => answer(VALID),
     );
     renderAt("/check/rcpt_8Fq2");
 
@@ -95,6 +98,20 @@ describe("the receipt check page", () => {
     expect(screen.queryByText("We don’t know this receipt.")).not.toBeInTheDocument();
   });
 
+  it("an answer outside the backend's envelope is not taken as valid", async () => {
+    stubFetch(async () => json(VALID));
+    renderAt("/check/rcpt_8Fq2");
+    expect(await screen.findByText(/isn’t answering properly/)).toBeInTheDocument();
+    expect(screen.queryByText("This receipt is real.")).not.toBeInTheDocument();
+  });
+
+  it("an envelope that is not a success is not taken as an answer", async () => {
+    stubFetch(async () => json({ success: false, data: VALID }));
+    renderAt("/check/rcpt_8Fq2");
+    expect(await screen.findByText(/isn’t answering properly/)).toBeInTheDocument();
+    expect(screen.queryByText("This receipt is real.")).not.toBeInTheDocument();
+  });
+
   it("too many checks says to wait", async () => {
     stubFetch(async () => json({ message: "Too Many Requests" }, 429));
     renderAt("/check/rcpt_8Fq2");
@@ -102,7 +119,7 @@ describe("the receipt check page", () => {
   });
 
   it("takes the whole link pasted in, and checks the code from it", async () => {
-    const fetch = stubFetch(async () => json(VALID));
+    const fetch = stubFetch(async () => answer(VALID));
     renderAt("/check");
 
     await userEvent.type(screen.getByLabelText("Receipt code"), "https://trafast.co/check/rcpt_8Fq2");
