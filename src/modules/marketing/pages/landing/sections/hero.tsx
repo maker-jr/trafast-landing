@@ -376,7 +376,7 @@ export default function Hero({
         </div>
       </div>
 
-      {/* Hold-to-pay button */}
+      {/* Swipe-up-to-pay button */}
       <div
         data-m="frag4"
         style={{

@@ -23,9 +23,9 @@ export const en: Dict = {
       who: "To Mama Nkechi",
       meta: "Oyingbo Market",
       amount: "Sending",
-      labels: { ready: "Hold to send", holding: "Keep holding…", pending: "Sending offline", done: "Sent" },
+      labels: { ready: "Swipe up to pay", holding: "Swipe up to pay", pending: "Sending offline", done: "Sent" },
       notes: {
-        ready: "Hold, don’t tap",
+        ready: "Swipe, don’t tap",
         holding: "No accidental sends",
         pending: "Phone to phone",
         done: "Mama Nkechi has it now",
@@ -49,7 +49,7 @@ export const en: Dict = {
       },
       notes: {
         ready: "No data on either phone",
-        holding: "They hold, you wait",
+        holding: "They swipe, you wait",
         pending: "Phone to phone",
         done: "Settles when you reconnect",
       },
@@ -75,7 +75,7 @@ export const en: Dict = {
     sub: "Send, receive and pay bills like always. Then pay anyone in person, instantly, with no network at all.",
     f0: "Send to any bank. Receive from anyone.",
     f1: "Bills, airtime, any QR. As usual.",
-    f2: "Pay in person. Instant. Final. No network needed.",
+    f2: "Pay in person. Instant. No network needed.",
     line: "Here’s what better looks like.",
     a0: "No more walking around looking for network.",
     a1: "No more fake alerts. If it says paid, it’s paid.",
@@ -101,12 +101,12 @@ export const en: Dict = {
         "Hand over your payment the way you’d hand over notes: right there, from your phone to theirs. No transfer to wait on, no change to find.",
       ],
       [
-        "Instant. Final. No take-backs.",
-        "The moment they accept, it’s done, on both phones. Nothing to confirm, nothing to reverse, no alert to doubt. Cash never disappointed you. Neither will this.",
+        "Instant, on both phones.",
+        "The moment they accept, both phones show the same receipt. If either phone has internet, the money is theirs there and then. If neither has, it waits safely on their phone and joins their balance when they go online, before the deadline their app shows.",
       ],
       [
         "Back online? Nothing to do.",
-        "Your payment was final the moment it happened. Trafast simply tidies up your history and makes sure your phone is ready for next time.",
+        "Your phone sends your payments through by itself, and your statement catches up. If you were paid while neither phone had internet, going online before the deadline is all it takes for the money to join your balance.",
       ],
     ],
   },
@@ -116,7 +116,7 @@ export const en: Dict = {
     h1: "Two phones. One receipt.",
     b1: "Every in-person payment is recorded on both phones at the same moment. No screenshots to trust, no alert to wait for. You both see the same thing.",
     h2: "Only you can say yes.",
-    b2: "Every payment is locked to your face or fingerprint and protected by the strongest security built into your phone. No one else can authorise it. Not even us.",
+    b2: "Every payment needs your payment PIN, and your face or fingerprint can enter it for you. The strongest security built into your phone protects it. No one else can authorise a payment. Not even us.",
     h3: "Your money, at a bank.",
     b3: "Trafast never holds your money. It sits in an account in your own name at a licensed bank, just like any other Nigerian bank account you own.",
   },
@@ -141,7 +141,7 @@ export const en: Dict = {
     items: [
       [
         "Is this a separate wallet I have to fund?",
-        "No. You have one balance, like any bank app. Nothing is moved or set aside. Trafast simply clears your phone to pay from that balance when there’s no network.",
+        "No. You have one balance, like any bank app. Up to ₦20,000 of it is set aside on your phone so you can pay when neither phone has internet. It is still your money, and Trafast tops it back up from your balance when you’re online.",
       ],
       [
         "How does it work with no internet at all?",
@@ -153,7 +153,7 @@ export const en: Dict = {
       ],
       [
         "Can a payment be reversed?",
-        "No. The moment they accept, it’s final on both phones. No fake alerts, no “debited but not credited”, no reversals after you’ve been given what you paid for.",
+        "Not by the person who paid. Once they accept, it’s theirs. Three things can change that: we can hold a payment while we check it, a payment made while neither phone had internet goes back to the payer if the receiver doesn’t go online in time, and we can recover money from a sender who cheated.",
       ],
       [
         "Do I need to do anything to be ready?",
@@ -161,7 +161,7 @@ export const en: Dict = {
       ],
       [
         "What if I lose my phone?",
-        "Nobody can pay from it. Every payment needs your face or fingerprint, and you can lock your account from another device the moment you notice.",
+        "Every payment needs your payment PIN, so someone holding your phone can’t pay without it. Lock your account from another device the moment you notice. Money set aside on the lost phone comes back to your balance within two days.",
       ],
       [
         "Is my money safe?",

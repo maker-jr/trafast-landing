@@ -23,9 +23,9 @@ export const pcm: Dict = {
       who: "To Mama Nkechi",
       meta: "Oyingbo Market",
       amount: "Sending",
-      labels: { ready: "Hold to send", holding: "Still hold am…", pending: "Sending offline", done: "E don go" },
+      labels: { ready: "Swipe up to pay", holding: "Swipe up to pay", pending: "Sending offline", done: "E don go" },
       notes: {
-        ready: "Hold am, no tap",
+        ready: "Swipe am, no tap",
         holding: "No mistake send",
         pending: "Phone to phone",
         done: "Mama Nkechi don get am",
@@ -49,7 +49,7 @@ export const pcm: Dict = {
       },
       notes: {
         ready: "No data for any phone",
-        holding: "Dem hold, you wait",
+        holding: "Dem swipe, you wait",
         pending: "Phone to phone",
         done: "E settle when you connect back",
       },
@@ -75,7 +75,7 @@ export const pcm: Dict = {
     sub: "Send, receive and pay bills as usual. Then pay anybody face to face, instantly, even without network.",
     f0: "Send to any bank. Collect from anybody.",
     f1: "Bills, airtime, any QR. As usual.",
-    f2: "Pay face to face. Instant. Final. No network needed.",
+    f2: "Pay face to face. Instant. No network needed.",
     line: "See wetin better look like.",
     a0: "No more waka up and down to find network.",
     a1: "No more fake alert. If e say paid, e don pay.",
@@ -101,12 +101,12 @@ export const pcm: Dict = {
         "Hand over your payment di way you go hand over naira notes: right there, from your phone to their own. No transfer to wait for, no change to find.",
       ],
       [
-        "Instant. Final. No take-back.",
-        "Di moment dem accept, e don finish for both phones. Nothing to confirm, nothing to reverse, no alert to doubt. Cash never disappoint you. Dis one no go disappoint too.",
+        "Instant, for both phones.",
+        "Di moment dem accept, both phones go show di same receipt. If any of di two phones get internet, di money na their own sharp sharp. If none get, e go dey safe for their phone, and e go enter their balance when dem go online before di deadline wey their app show.",
       ],
       [
         "Network come back? Nothing to do.",
-        "Your payment don final di moment e happen. Trafast just arrange your history and make sure your phone ready for next time.",
+        "Your phone go send your payments go by itself, and your statement go catch up. If dem pay you when none of di two phones get internet, just go online before di deadline and di money go enter your balance.",
       ],
     ],
   },
@@ -116,7 +116,7 @@ export const pcm: Dict = {
     h1: "Two phones. One receipt.",
     b1: "Every face-to-face payment dey recorded for both phones di same moment. No screenshot to trust, no alert to wait for. Both of you see di same thing.",
     h2: "Only you fit say yes.",
-    b2: "Every payment dey locked to your face or fingerprint, protected by di strongest security inside your phone. Nobody else fit approve am. Even us.",
+    b2: "Every payment need your payment PIN, and your face or fingerprint fit enter am for you. Di strongest security inside your phone dey protect am. Nobody else fit approve payment. Even us.",
     h3: "Your money, for bank.",
     b3: "Trafast no dey hold your money. E dey sit for account wey carry your own name for licensed bank, just like any other Nigerian bank account wey you get.",
   },
@@ -141,7 +141,7 @@ export const pcm: Dict = {
     items: [
       [
         "Na separate wallet I need to fund?",
-        "No. You get one balance, like any bank app. Nothing dey moved or set aside. Trafast just clear your phone to pay from that balance when network no dey.",
+        "No. You get one balance, like any bank app. Up to ₦20,000 from am dey set aside for your phone so you fit pay when none of di two phones get internet. E still be your money, and Trafast go top am up from your balance when you dey online.",
       ],
       [
         "How e dey work without internet at all?",
@@ -153,7 +153,7 @@ export const pcm: Dict = {
       ],
       [
         "Person fit reverse payment?",
-        "No. Di moment dem accept, e final for both phones. No fake alert, no “debited but not credited”, no reversal after dem don give you wetin you pay for.",
+        "No be di person wey pay fit reverse am. Once dem accept, e don be their own. Three things fit change am: we fit hold payment while we dey check am, payment wey happen when none of di two phones get internet go go back to di payer if di person wey collect no go online on time, and we fit collect money back from sender wey cheat.",
       ],
       [
         "I need to do anything to dey ready?",
@@ -161,7 +161,7 @@ export const pcm: Dict = {
       ],
       [
         "Wetin if I lose my phone?",
-        "Nobody fit pay from am. Every payment need your face or fingerprint, and you fit lock your account from another device di moment you notice.",
+        "Every payment need your payment PIN, so person wey hold your phone no fit pay without am. Lock your account from another device di moment you notice. Money wey dey set aside for di lost phone go come back to your balance within two days.",
       ],
       [
         "My money safe?",

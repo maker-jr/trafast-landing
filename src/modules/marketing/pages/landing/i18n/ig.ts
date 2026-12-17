@@ -24,13 +24,13 @@ export const ig: Dict = {
       meta: "Ahịa Oyingbo",
       amount: "Na-eziga",
       labels: {
-        ready: "Jide ka i ziga",
-        holding: "Nọgide na-ejide…",
+        ready: "Dọrọ elu ka ị kwụọ",
+        holding: "Dọrọ elu ka ị kwụọ",
         pending: "Na-eziga n’enweghị netwọk",
         done: "Ezigala",
       },
       notes: {
-        ready: "Jide, apịla",
+        ready: "Dọrọ, apịla",
         holding: "Enweghị izipu na mberede",
         pending: "Ekwentị ruo ekwentị",
         done: "Mama Nkechi enwetala ya",
@@ -54,7 +54,7 @@ export const ig: Dict = {
       },
       notes: {
         ready: "Enweghị data n’ekwentị ọ bụla",
-        holding: "Ha jide, ị chere",
+        holding: "Ha dọrọ, ị chere",
         pending: "Ekwentị ruo ekwentị",
         done: "Ọ ga-abanye mgbe ị jikọtara ọzọ",
       },
@@ -80,7 +80,7 @@ export const ig: Dict = {
     sub: "Ziga, nata ma kwụọ ụgwọ dị ka mgbe niile. Mgbe ahụ kwụọ onye ọ bụla ihu na ihu, ozugbo, n’enweghị netwọk ma ọlị.",
     f0: "Ziga n’ụlọ akụ ọ bụla. Nata n’aka onye ọ bụla.",
     f1: "Ụgwọ, kaadị ekwentị, QR ọ bụla. Dị ka mgbe niile.",
-    f2: "Kwụọ ihu na ihu. Ozugbo. Kpamkpam. Ọ chọghị netwọk.",
+    f2: "Kwụọ ihu na ihu. Ozugbo. Ọ chọghị netwọk.",
     line: "Lee otú ka mma dị.",
     a0: "Ọ dịghịzi ịgagharị na-achọ netwọk.",
     a1: "Ọ dịghịzi alert ụgha. Ọ bụrụ na ọ sị akwụọla, akwụọla.",
@@ -106,12 +106,12 @@ export const ig: Dict = {
         "Nyefee ụgwọ gị otú ị ga-esi nyefee akwụkwọ ego: ebe ahụ, site n’ekwentị gị ruo nke ha. Enweghị nyefe ị ga-echere, enweghị mgbanwe ị ga-achọ.",
       ],
       [
-        "Ozugbo. Kpamkpam. Enweghị nweghachi.",
-        "Ozugbo ha nabatara ya, ọ gwụla, n’ekwentị abụọ. Enweghị ihe ị ga-akwado, enweghị ihe ị ga-eweghachi, enweghị alert ị ga-enwe obi abụọ. Ego aka emebeghị gị nkụda mmụọ. Nke a agaghị eme.",
+        "Ozugbo, n’ekwentị abụọ.",
+        "Ozugbo ha nabatara ya, ekwentị abụọ na-egosi otu akwụkwọ nnata. Ọ bụrụ na otu n’ime ekwentị abụọ nwere ịntanetị, ego ahụ bụ nke ha ozugbo. Ọ bụrụ na ọ nweghị nke nwere, ego ahụ dị nchebe n’ekwentị ha, ọ ga-abanyekwa na balance ha mgbe ha banyere n’ịntanetị tupu oge ngwa ha gosiri.",
       ],
       [
         "Netwọk alọghachila? Enweghị ihe ị ga-eme.",
-        "Ụgwọ gị gwụchara ozugbo o mere. Trafast na-edozi naanị akụkọ gị ma hụ na ekwentị gị dị njikere maka oge ọzọ.",
+        "Ekwentị gị na-eziga ụgwọ gị n’onwe ya, ndekọ akaụntụ gị ga-esokwa. Ọ bụrụ na a kwụrụ gị ụgwọ mgbe ekwentị abụọ enweghị ịntanetị, ịbanye n’ịntanetị tupu oge njedebe bụ naanị ihe ọ chọrọ ka ego ahụ banye na balance gị.",
       ],
     ],
   },
@@ -121,7 +121,7 @@ export const ig: Dict = {
     h1: "Ekwentị abụọ. Otu akwụkwọ nnata.",
     b1: "A na-edekọ ụgwọ ihu na ihu ọ bụla n’ekwentị abụọ n’otu oge. Enweghị screenshot ị ga-ekwenye, enweghị alert ị ga-echere. Unu abụọ na-ahụ otu ihe.",
     h2: "Naanị gị nwere ike ikwe.",
-    b2: "A kpọchiri ụgwọ ọ bụla n’ihu gị ma ọ bụ mkpịsị aka gị, nchekwa kacha sie ike n’ekwentị gị na-echebe ya. Ọ dịghị onye ọzọ nwere ike ịkwado ya. Ọbụna anyị.",
+    b2: "Ụgwọ ọ bụla chọrọ PIN ịkwụ ụgwọ gị, ihu gị ma ọ bụ mkpịsị aka gị nwekwara ike itinye ya maka gị. Nchekwa kacha sie ike n’ekwentị gị na-echebe ya. Ọ dịghị onye ọzọ nwere ike ịkwado ụgwọ. Ọbụna anyị.",
     h3: "Ego gị, n’ụlọ akụ.",
     b3: "Trafast anaghị ejide ego gị. Ọ dị n’akauntụ nwere aha gị n’ụlọ akụ nwere ikikere, dị ka akauntụ ụlọ akụ Naịjirịa ọ bụla ị nwere.",
   },
@@ -146,7 +146,7 @@ export const ig: Dict = {
     items: [
       [
         "Ọ bụ obere akpa ego dị iche m ga-etinye ego?",
-        "Mba. Ị nwere otu balance, dị ka ngwa ụlọ akụ ọ bụla. Ọ dịghị ihe a na-ebugharị ma ọ bụ debe iche. Trafast na-enye naanị ekwentị gị ikike ịkwụ ụgwọ site na balance ahụ mgbe enweghị netwọk.",
+        "Mba. Ị nwere otu balance, dị ka ngwa ụlọ akụ ọ bụla. A na-edebe ihe ruru ₦20,000 n’ime ya n’ekwentị gị ka ị nwee ike ịkwụ ụgwọ mgbe ekwentị abụọ enweghị ịntanetị. Ọ ka bụ ego gị, Trafast na-ejupụtakwa ya site na balance gị mgbe ị nọ n’ịntanetị.",
       ],
       [
         "Kedụ ka ọ si arụ ọrụ n’enweghị ịntanetị ma ọlị?",
@@ -158,7 +158,7 @@ export const ig: Dict = {
       ],
       [
         "Enwere ike iweghachi ụgwọ?",
-        "Mba. Ozugbo ha nabatara ya, ọ gwụla n’ekwentị abụọ. Enweghị alert ụgha, enweghị “ewepụla ma ọ bataghị”, enweghị nweghachi mgbe e nyechara gị ihe ị kwụrụ ụgwọ ya.",
+        "Ọ bụghị onye kwụrụ ụgwọ. Ozugbo ha nabatara ya, ọ bụ nke ha. Ihe atọ nwere ike ịgbanwe nke ahụ: anyị nwere ike ijide ụgwọ ka anyị na-enyocha ya, ụgwọ a kwụrụ mgbe ekwentị abụọ enweghị ịntanetị na-alaghachi n’aka onye kwụrụ ya ma ọ bụrụ na onye nnata abanyeghị n’ịntanetị n’oge, anyị nwekwara ike inweghachi ego n’aka onye zitere ya nke ghọrọ aghụghọ.",
       ],
       [
         "Ọ dị ihe m ga-eme ka m dị njikere?",
@@ -166,11 +166,11 @@ export const ig: Dict = {
       ],
       [
         "Gịnị ma ọ bụrụ na ekwentị m furu?",
-        "Ọ dịghị onye nwere ike ịkwụ ụgwọ site na ya. Ụgwọ ọ bụla chọrọ ihu gị ma ọ bụ mkpịsị aka gị, ị nwekwara ike ikpọchi akaụntụ gị site na ngwaọrụ ọzọ ozugbo ị chọpụtara.",
+        "Ụgwọ ọ bụla chọrọ PIN ịkwụ ụgwọ gị, ya mere onye jidere ekwentị gị enweghị ike ịkwụ ụgwọ na-enweghị ya. Kpọchie akaụntụ gị site na ngwaọrụ ọzọ ozugbo ị chọpụtara. Ego e debere n’ekwentị ahụ furu efu ga-alaghachi na balance gị n’ime ụbọchị abụọ.",
       ],
       [
         "Ego m dị nchebe?",
-        "Ee. Ụlọ ọrụ ego nwere ikikere ji ya ma na-echebe ya, nchekwa kacha sie ike n’ekwentị gị na-echebekwa ụgwọ ọ bụla.",
+        "Ee. Ụlọ akụ nwere ikikere na-ejide ya, nchekwa kacha sie ike n’ekwentị gị na-echebekwa ụgwọ ọ bụla.",
       ],
       [
         "Enwere ụgwọ ọrụ?",

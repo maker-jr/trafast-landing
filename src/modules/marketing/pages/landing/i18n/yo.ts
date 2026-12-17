@@ -24,13 +24,13 @@ export const yo: Dict = {
       meta: "Ọjà Oyingbo",
       amount: "Ń fi ránṣẹ́",
       labels: {
-        ready: "Dì mú láti fi ránṣẹ́",
-        holding: "Tẹ̀síwájú dì mú…",
+        ready: "Fà á sókè láti sanwó",
+        holding: "Fà á sókè láti sanwó",
         pending: "Ń fi ránṣẹ́ láìsí nẹ́tíwọ́ọ̀kì",
         done: "Ó ti lọ",
       },
       notes: {
-        ready: "Dì mú, kò sí títẹ̀",
+        ready: "Fà á sókè, kò sí títẹ̀",
         holding: "Kò sí fífi ránṣẹ́ lásán",
         pending: "Fóònù sí fóònù",
         done: "Mama Nkechi ti gbà á",
@@ -54,7 +54,7 @@ export const yo: Dict = {
       },
       notes: {
         ready: "Kò sí data lórí fóònù kankan",
-        holding: "Wọ́n dì mú, o dúró",
+        holding: "Wọ́n fà á sókè, o dúró",
         pending: "Fóònù sí fóònù",
         done: "Yóò wọ àkáǹtì nígbà tí o bá tún so pọ̀",
       },
@@ -80,7 +80,7 @@ export const yo: Dict = {
     sub: "Fi ránṣẹ́, gbà, kí o sì san owó ìnáwó bí ìgbà gbogbo. Lẹ́yìn náà san owó fún ẹnikẹ́ni ní ojúkojú, lẹ́sẹ̀kẹsẹ̀, láìsí nẹ́tíwọ́ọ̀kì rárá.",
     f0: "Fi ránṣẹ́ sí báńkì èyíkéyìí. Gbà láti ọwọ́ ẹnikẹ́ni.",
     f1: "Owó ìnáwó, káàdì fóònù, QR èyíkéyìí. Bí ìgbà gbogbo.",
-    f2: "Sanwó ní ojúkojú. Lẹ́sẹ̀kẹsẹ̀. Pátápátá. Kò nílò nẹ́tíwọ́ọ̀kì.",
+    f2: "Sanwó ní ojúkojú. Lẹ́sẹ̀kẹsẹ̀. Kò nílò nẹ́tíwọ́ọ̀kì.",
     line: "Èyí ni bí ohun tí ó dára jù ṣe rí.",
     a0: "Kò sí rìn kiri mọ́ láti wá nẹ́tíwọ́ọ̀kì.",
     a1: "Kò sí alert èké mọ́. Tí ó bá sọ pé a ti sanwó, a ti sanwó.",
@@ -106,12 +106,12 @@ export const yo: Dict = {
         "Fi owó rẹ lélẹ̀ bí o ṣe máa fi owó bébà lélẹ̀: níbẹ̀ gan-an, láti fóònù rẹ sí tiwọn. Kò sí ìfiránṣẹ́ láti dúró de, kò sí ìyípadà láti wá.",
       ],
       [
-        "Lẹ́sẹ̀kẹsẹ̀. Pátápátá. Kò sí ìgbàpadà.",
-        "Ní àsìkò tí wọ́n bá gbà á, ó ti parí, lórí fóònù méjèèjì. Kò sí ohun láti jẹ́rìí, kò sí ohun láti dá padà, kò sí alert láti ṣiyèméjì. Owó ọwọ́ kò tíì já ọ kulẹ̀ rí. Èyí náà kò ní.",
+        "Lẹ́sẹ̀kẹsẹ̀, lórí fóònù méjèèjì.",
+        "Ní àsìkò tí wọ́n bá gbà á, fóònù méjèèjì ń fi ìwé-ẹ̀rí kan náà hàn. Tí ọ̀kan nínú fóònù méjèèjì bá ní ayélujára, owó náà di tiwọn lẹ́sẹ̀kẹsẹ̀. Tí kò bá sí èyí tí ó ní, owó náà wà ní ààbò lórí fóònù wọn, yóò sì wọ balance wọn nígbà tí wọ́n bá lọ sórí ayélujára kí àkókò tí ohun èlò wọn fi hàn tó tán.",
       ],
       [
         "Nẹ́tíwọ́ọ̀kì ti padà? Kò sí ohun láti ṣe.",
-        "Owó rẹ ti parí ní àsìkò tí ó ṣẹlẹ̀. Trafast kàn ń to ìtàn rẹ ó sì rí i dájú pé fóònù rẹ ti ṣetán fún ìgbà mìíràn.",
+        "Fóònù rẹ fúnra rẹ̀ ń fi owó tí o san ránṣẹ́, àkọsílẹ̀ àkáǹtì rẹ yóò sì tẹ̀lé e. Tí wọ́n bá san owó fún ọ nígbà tí kò sí ayélujára lórí fóònù méjèèjì, lílọ sórí ayélujára kí àkókò ìparí tó dé ni gbogbo ohun tí ó nílò kí owó náà lè wọ balance rẹ.",
       ],
     ],
   },
@@ -121,7 +121,7 @@ export const yo: Dict = {
     h1: "Fóònù méjì. Ìwé-ẹ̀rí kan.",
     b1: "Gbogbo owó ojúkojú ni a ń kọ sílẹ̀ lórí fóònù méjèèjì ní àsìkò kan náà. Kò sí screenshot láti gbàgbọ́, kò sí alert láti dúró de. Ẹ̀yin méjèèjì ń rí ohun kan náà.",
     h2: "Ìwọ nìkan ló lè sọ bẹ́ẹ̀ni.",
-    b2: "Gbogbo owó ni a ti fi ojú rẹ tàbí ìka rẹ tì, tí ààbò tó lágbára jù nínú fóònù rẹ sì ń dáàbò bò. Kò sí ẹlòmíràn tí ó lè fọwọ́ sí i. Kódà àwa.",
+    b2: "Gbogbo owó nílò PIN ìsanwó rẹ, ojú rẹ tàbí ìka rẹ sì lè tẹ̀ ẹ́ sí i fún ọ. Ààbò tó lágbára jù nínú fóònù rẹ ń dáàbò bò ó. Kò sí ẹlòmíràn tí ó lè fọwọ́ sí owó. Kódà àwa.",
     h3: "Owó rẹ, nínú báńkì.",
     b3: "Trafast kì í di owó rẹ mú. Ó wà nínú àkáǹtì tí ó ní orúkọ rẹ nínú báńkì tí ó ní ìwé-àṣẹ, bí àkáǹtì báńkì Nàìjíríà mìíràn tí o ní.",
   },
@@ -146,7 +146,7 @@ export const yo: Dict = {
     items: [
       [
         "Ṣé wallet ọ̀tọ̀ ni tí mo gbọ́dọ̀ fi owó sí?",
-        "Rárá. O ní balance kan, bí ohun èlò báńkì èyíkéyìí. Kò sí ohun tí a gbé tàbí fi pamọ́. Trafast kàn fún fóònù rẹ láṣẹ láti sanwó láti balance yẹn nígbà tí kò bá sí nẹ́tíwọ́ọ̀kì.",
+        "Rárá. O ní balance kan, bí ohun èlò báńkì èyíkéyìí. Títí dé ₦20,000 nínú rẹ̀ ni a fi pamọ́ sórí fóònù rẹ kí o lè sanwó nígbà tí kò sí ayélujára lórí fóònù méjèèjì. Owó rẹ ṣì ni, Trafast sì ń fi kún un láti balance rẹ nígbà tí o bá wà lórí ayélujára.",
       ],
       [
         "Báwo ni ó ṣe ń ṣiṣẹ́ láìsí ayélujára rárá?",
@@ -158,7 +158,7 @@ export const yo: Dict = {
       ],
       [
         "Ṣé a lè dá owó padà?",
-        "Rárá. Ní àsìkò tí wọ́n bá gbà á, ó ti parí lórí fóònù méjèèjì. Kò sí alert èké, kò sí “wọ́n yọ owó ṣùgbọ́n kò wọlé”, kò sí ìdápadà lẹ́yìn tí wọ́n ti fún ọ ní ohun tí o san fún.",
+        "Kì í ṣe ẹni tí ó sanwó. Ní kété tí wọ́n bá gbà á, ó ti di tiwọn. Ohun mẹ́ta lè yí èyí padà: a lè dá owó dúró nígbà tí a bá ń ṣàyẹ̀wò rẹ̀, owó tí a san nígbà tí kò sí ayélujára lórí fóònù méjèèjì yóò padà sọ́dọ̀ ẹni tí ó san án tí ẹni tí wọ́n san fún kò bá lọ sórí ayélujára lásìkò, a sì lè gba owó padà lọ́wọ́ ẹni tí ó fi ránṣẹ́ tí ó ṣe màgòmágó.",
       ],
       [
         "Ṣé mo nílò láti ṣe ohunkóhun láti ṣetán?",
@@ -166,7 +166,7 @@ export const yo: Dict = {
       ],
       [
         "Tí mo bá pàdánù fóònù mi ńkọ́?",
-        "Kò sí ẹni tí ó lè sanwó láti ibẹ̀. Gbogbo owó nílò ojú rẹ tàbí ìka rẹ, o sì lè tì àkáǹtì rẹ láti ẹ̀rọ mìíràn ní àsìkò tí o bá kíyèsí.",
+        "Gbogbo owó nílò PIN ìsanwó rẹ, nítorí náà ẹni tí ó mú fóònù rẹ kò lè sanwó láìsí i. Tì àkáǹtì rẹ láti ẹ̀rọ mìíràn ní kété tí o bá kíyèsí. Owó tí a fi pamọ́ sórí fóònù tí ó sọnù yóò padà sí balance rẹ láàárín ọjọ́ méjì.",
       ],
       [
         "Ṣé owó mi ní ààbò?",

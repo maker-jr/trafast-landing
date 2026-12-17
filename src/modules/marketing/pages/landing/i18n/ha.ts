@@ -24,13 +24,13 @@ export const ha: Dict = {
       meta: "Kasuwar Oyingbo",
       amount: "Ana tura",
       labels: {
-        ready: "Riƙe don turawa",
-        holding: "Ci gaba da riƙewa…",
+        ready: "Ja sama don biya",
+        holding: "Ja sama don biya",
         pending: "Ana tura ba tare da network ba",
         done: "An tura",
       },
       notes: {
-        ready: "Riƙe, ba taɓawa ba",
+        ready: "Ja, ba taɓawa ba",
         holding: "Babu turawa bisa kuskure",
         pending: "Waya zuwa waya",
         done: "Mama Nkechi ta karɓa yanzu",
@@ -54,7 +54,7 @@ export const ha: Dict = {
       },
       notes: {
         ready: "Babu data a kowace waya",
-        holding: "Su riƙe, ka jira",
+        holding: "Su ja, ka jira",
         pending: "Waya zuwa waya",
         done: "Zai daidaita idan ka haɗu",
       },
@@ -80,7 +80,7 @@ export const ha: Dict = {
     sub: "Tura, karɓa da biyan kuɗaɗe kamar kullum. Sannan ka biya kowa ido da ido, nan take, ba tare da network kwata-kwata.",
     f0: "Tura zuwa kowane banki. Karɓa daga kowa.",
     f1: "Kuɗaɗe, katin waya, kowane QR. Kamar kullum.",
-    f2: "Biya ido da ido. Nan take. Tabbatacce. Babu buƙatar network.",
+    f2: "Biya ido da ido. Nan take. Babu buƙatar network.",
     line: "Ga yadda mafi kyau yake.",
     a0: "Ba sauran yawo neman network.",
     a1: "Ba sauran alert na ƙarya. Idan ya ce an biya, an biya.",
@@ -106,12 +106,12 @@ export const ha: Dict = {
         "Miƙa biyanka kamar yadda za ka miƙa takardun kuɗi: nan take, daga wayarka zuwa tasu. Babu turawa da za a jira, babu canji da za a nema.",
       ],
       [
-        "Nan take. Tabbatacce. Babu mayarwa.",
-        "Da suka karɓa, an gama, a wayoyin biyu. Babu abin tabbatarwa, babu abin mayarwa, babu alert da za a yi shakka. Tsabar kuɗi ba ta taɓa kunyata ka. Wannan ma ba zai yi ba.",
+        "Nan take, a wayoyin biyu.",
+        "Da suka karɓa, wayoyin biyu suna nuna rasit ɗaya. Idan ɗaya daga cikin wayoyin na da intanet, kuɗin nasu ne nan take. Idan babu ko ɗaya, kuɗin suna nan lafiya a wayarsu, kuma za su shiga balance ɗinsu idan sun shiga intanet kafin lokacin da manhajarsu ta nuna.",
       ],
       [
         "Network ya dawo? Babu abin yi.",
-        "Biyanka ya tabbata tun lokacin da ya faru. Trafast na tsara tarihinka ne kawai ya tabbatar wayarka a shirye take don gaba.",
+        "Wayarka na tura biyanka da kanta, kuma bayanan asusunka za su daidaita. Idan an biya ka lokacin da babu intanet a wayoyin biyu, shiga intanet kafin lokacin ƙarshe shi ne kawai abin da ake buƙata don kuɗin su shiga balance ɗinka.",
       ],
     ],
   },
@@ -121,7 +121,7 @@ export const ha: Dict = {
     h1: "Wayoyi biyu. Rasit ɗaya.",
     b1: "Kowane biyan ido da ido ana rubuta shi a wayoyin biyu a lokaci guda. Babu screenshot da za a amince, babu alert da za a jira. Dukanku kuna ganin abu ɗaya.",
     h2: "Kai kaɗai za ka ce eh.",
-    b2: "Kowane biya an kulle shi da fuskarka ko yatsanka, kuma tsaro mafi ƙarfi a wayarka ke kare shi. Babu wanda zai iya ba da izini. Har da mu.",
+    b2: "Kowane biya na buƙatar PIN ɗin biyanka, kuma fuskarka ko yatsanka na iya saka shi maka. Tsaro mafi ƙarfi a wayarka ke kare shi. Babu wanda zai iya ba da izinin biya. Har da mu.",
     h3: "Kuɗin ka, a banki.",
     b3: "Trafast ba ya riƙe kuɗin ka. Suna cikin asusu mai sunan ka a banki mai lasisi, kamar kowane asusun banki na Najeriya da kake da shi.",
   },
@@ -146,7 +146,7 @@ export const ha: Dict = {
     items: [
       [
         "Wannan wallet ce dabam da zan saka kuɗi?",
-        "A’a. Kana da balance ɗaya, kamar kowace manhajar banki. Babu abin da ake motsa ko ajiye. Trafast na ba wayarka izini ne kawai ta biya daga wannan balance idan babu network.",
+        "A’a. Kana da balance ɗaya, kamar kowace manhajar banki. Har zuwa ₦20,000 daga ciki ana ajiye shi a wayarka don ka iya biya idan babu intanet a wayoyin biyu. Kuɗinka ne har yanzu, kuma Trafast na cika shi daga balance ɗinka idan kana kan intanet.",
       ],
       [
         "Ta yaya yake aiki ba tare da intanet ba kwata-kwata?",
@@ -158,7 +158,7 @@ export const ha: Dict = {
       ],
       [
         "Za a iya mayar da biya?",
-        "A’a. Da suka karɓa, ya tabbata a wayoyin biyu. Babu alert na ƙarya, babu “an cire amma ba a saka ba”, babu mayarwa bayan an ba ka abin da ka biya.",
+        "Ba wanda ya biya ba. Da suka karɓa, nasu ne. Abubuwa uku na iya canza hakan: za mu iya riƙe biya yayin da muke bincike, biyan da aka yi lokacin da babu intanet a wayoyin biyu yana komawa ga mai biya idan wanda aka biya bai shiga intanet a kan lokaci ba, kuma za mu iya karɓo kuɗi daga mai turawa wanda ya yi zamba.",
       ],
       [
         "Ina buƙatar yin wani abu don shiri?",
@@ -166,7 +166,7 @@ export const ha: Dict = {
       ],
       [
         "Idan wayata ta ɓace fa?",
-        "Babu wanda zai iya biya daga ita. Kowane biya na buƙatar fuskarka ko yatsanka, kuma kana iya kulle asusunka daga wata na’ura da ka lura.",
+        "Kowane biya na buƙatar PIN ɗin biyanka, don haka wanda ke riƙe da wayarka ba zai iya biya ba tare da shi ba. Kulle asusunka daga wata na’ura da zarar ka lura. Kuɗin da aka ajiye a wayar da ta ɓace za su dawo cikin balance ɗinka cikin kwana biyu.",
       ],
       [
         "Kuɗina suna da tsaro?",
