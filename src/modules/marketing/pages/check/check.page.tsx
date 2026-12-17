@@ -119,7 +119,8 @@ export default function CheckPage() {
           Is this receipt real?
         </h1>
         <p style={{ margin: "22px 0 0", fontSize: 19, lineHeight: 1.5, fontWeight: 600, color: "#6E6459" }}>
-          Type the code labelled Check code or Reference on a Trafast receipt, or scan its QR code with your camera.
+          Receipts for in-person payments carry a QR code beside “Scan to check this receipt is real”. Scan it, or type
+          the Check code printed there (or the Reference, if there is no Check code).
         </p>
 
         <form onSubmit={onSubmit} style={{ marginTop: 36, display: "flex", gap: 12, flexWrap: "wrap" }}>
@@ -190,7 +191,8 @@ function Result({ state, onRetry }: { state: State; onRetry: () => void }) {
       return (
         <Panel tone="clay" title="We don’t know this receipt.">
           No payment we have settled carries the code <Code>{state.code}</Code>. Check it matches the
-          receipt exactly. If it does, don’t accept this receipt as proof of payment.
+          receipt exactly. Only receipts for in-person payments can be checked here. If it does, don’t
+          accept this receipt as proof of payment.
         </Panel>
       );
     case "error":

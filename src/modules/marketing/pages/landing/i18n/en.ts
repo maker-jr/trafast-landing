@@ -169,7 +169,7 @@ export const en: Dict = {
       ],
       [
         "Is there a fee?",
-        "In-person payments between Trafast users are free. Transfers to other banks carry a small Trafast fee plus VAT, and stamp duty where the law requires it. If any other payment carries a charge, we show it and the total before you pay.",
+        "In-person payments between Trafast users are free. Transfers to other banks can carry a small Trafast fee plus VAT, and stamp duty where the law requires it. If a payment carries a charge, we show it and the total before you pay.",
       ],
     ],
   },

@@ -242,6 +242,17 @@ const CLAIMS: { claim: string; old: string[] }[] = [
     old: ["tells us yes or no", "Your phone tells us you passed"],
   },
   {
+    claim: "Transfers to other banks always carry a fee",
+    old: [
+      "Transfers to other banks carry a small",
+      "Transfer to other banks get small",
+      "Turawa zuwa wasu bankuna na da ƙaramin",
+      "Ìfiránṣẹ́ sí báńkì mìíràn ní owó iṣẹ́",
+      "Nyefe n’ụlọ akụ ndị ọzọ nwere obere",
+      "If any other payment",
+    ],
+  },
+  {
     claim: "Some bills carry a Trafast fee",
     old: [
       "and some bills",

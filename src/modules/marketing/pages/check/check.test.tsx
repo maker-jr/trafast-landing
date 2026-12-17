@@ -62,13 +62,18 @@ describe("the receipt check page", () => {
     await userEvent.click(screen.getByRole("button", { name: "Check" }));
 
     expect(await screen.findByText("We don’t know this receipt.")).toBeInTheDocument();
+    expect(screen.getByText(/Only receipts for in-person payments can be checked here\. If it does, don’t accept/)).toBeInTheDocument();
     expect(screen.queryByText("This receipt is real.")).not.toBeInTheDocument();
     expect(urlOf(fetch, 1)).toMatch(/\/api\/receipts\/made-up-code\/check$/);
   });
 
-  it("says which code on the slip to type", () => {
+  it("says which receipts carry a code, and which code on the slip to type", () => {
     renderAt("/check");
-    expect(screen.getByText(/the code labelled Check code or Reference/)).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        "Receipts for in-person payments carry a QR code beside “Scan to check this receipt is real”. Scan it, or type the Check code printed there (or the Reference, if there is no Check code).",
+      ),
+    ).toBeInTheDocument();
   });
 
   it("reads the receipt code from the path segment the QR code holds", async () => {

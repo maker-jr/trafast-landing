@@ -97,7 +97,7 @@ const SECTIONS: LegalSection[] = [
     title: "Fees",
     paras: [
       "In-person Trafast payments are free, offline or online.",
-      "Transfers to other banks carry a small Trafast fee, with VAT on that fee shown as its own line, and stamp duty where the law requires it. If any other payment carries a charge, the app shows it and the total before you pay. We show you the total before you send, never after, and if the fee changes before you confirm, we show you the new total instead of sending. If we ever introduce a new fee, you will see it in the app before it applies, never as a surprise on a statement.",
+      "Transfers to other banks can carry a small Trafast fee, with VAT on that fee shown as its own line, and stamp duty where the law requires it. If a payment carries a charge, the app shows it and the total before you pay. We show you the total before you send, never after, and if the fee changes before you confirm, we show you the new total instead of sending. If we ever introduce a new fee, you will see it in the app before it applies, never as a surprise on a statement.",
     ],
   },
   {
