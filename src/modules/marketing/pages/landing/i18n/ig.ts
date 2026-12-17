@@ -56,7 +56,7 @@ export const ig: Dict = {
         ready: "Enweghị data n’ekwentị ọ bụla",
         holding: "Ha dọrọ, ị chere",
         pending: "Ekwentị ruo ekwentị",
-        done: "Ọ ga-abanye mgbe ị jikọtara ọzọ",
+        done: "Banye n’ịntanetị tupu oge njedebe",
       },
     },
     noSignal: "Enweghị signal",
@@ -99,7 +99,7 @@ export const ig: Dict = {
       ],
       [
         "Mgbe netwọk dị nro, ma ọ bụ furu.",
-        "Ọ bụghị nsogbu. E nyerela ekwentị gị ikike, ya mere ị dị njikere mgbe niile. Ụgwọ na-aga ngwa ngwa dị ka mgbe niile, ọbụna n’enweghị netwọk.",
+        "Ọ bụghị nsogbu. E debelarị ihe ruru ₦20,000 n’ekwentị gị, ya mere ị dị njikere. Kwụọ site na ya ozugbo ruo n’ekwentị ha, ọbụna mgbe ekwentị abụọ enweghị ịntanetị.",
       ],
       [
         "Kwụọ dị ka ego aka. N’enweghị ego aka.",
@@ -136,7 +136,7 @@ export const ig: Dict = {
     h1: "Netwọk nwụọ? A ka kwụrụ gị.",
     b1: "Ozugbo nyefe agaghị aga, onye ahịa gị na-akwụ gị ụgwọ site na Trafast. Ekwentị ruo ekwentị, ebe ahụ.",
     h2: "Otu ndekọ. Ụlọ akụ gị.",
-    b2: "Ahịa Trafast ọ bụla na-abanye n’akaụntụ gị ozugbo ị jikọtara ọzọ, tinyere ihe ndị ọzọ niile.",
+    b2: "Ahịa Trafast ọ bụla na-abanye na balance gị tinyere ihe ndị ọzọ niile. I natara ya mgbe ekwentị abụọ enweghị ịntanetị? Banye n’ịntanetị tupu oge njedebe ngwa gị gosiri.",
     add: "Tinye Trafast n’ebe ị na-ere ahịa",
     talk: "Gwa anyị okwu",
   },

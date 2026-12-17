@@ -197,6 +197,39 @@ const CLAIMS: { claim: string; old: string[] }[] = [
     old: ["Every 10 minutes", "we stop money leaving Trafast", "alerted at once"],
   },
   {
+    claim: "Your phone was already cleared",
+    old: [
+      "Your phone was already cleared",
+      "Your phone don already clear",
+      "An riga an ba wayarka izini",
+      "A ti fún fóònù rẹ láṣẹ tẹ́lẹ̀",
+      "E nyerela ekwentị gị ikike",
+    ],
+  },
+  {
+    claim: "Settles the moment you reconnect, with no deadline",
+    old: [
+      "Settles when you reconnect",
+      "settles to your account the moment you reconnect",
+      "E settle when you connect back",
+      "settle inside your account di moment you connect back",
+      "Zai daidaita idan ka haɗu",
+      "tana shiga asusunka da ka haɗu",
+      "Yóò wọ àkáǹtì nígbà tí o bá tún so pọ̀",
+      "ń wọ àkáǹtì rẹ ní àsìkò tí o bá tún so pọ̀",
+      "Ọ ga-abanye mgbe ị jikọtara ọzọ",
+      "na-abanye n’akaụntụ gị ozugbo ị jikọtara ọzọ",
+    ],
+  },
+  {
+    claim: "Close it in the app; keys deleted at sign-out; support deleted after two years",
+    old: [
+      "close it at any time in the app",
+      "Device security keys are deleted",
+      "Support conversations are deleted after two years",
+    ],
+  },
+  {
     claim: "The app's own lines in the mock-ups (app spec section 9)",
     old: ["No internet involved", "Cleared to pay up to", "Paid from your balance. No network needed."],
   },

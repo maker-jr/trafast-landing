@@ -51,7 +51,7 @@ export const pcm: Dict = {
         ready: "No data for any phone",
         holding: "Dem swipe, you wait",
         pending: "Phone to phone",
-        done: "E settle when you connect back",
+        done: "Go online before di deadline",
       },
     },
     noSignal: "No signal",
@@ -94,7 +94,7 @@ export const pcm: Dict = {
       ],
       [
         "When network weak, or e no dey at all.",
-        "No problem. Your phone don already clear, so you dey ready anytime. Payment go through fast as ever, even without network.",
+        "No problem. Up to ₦20,000 don already dey set aside for your phone, so you dey ready. Pay from am straight to their phone, even when none of di two phones get internet.",
       ],
       [
         "Pay like cash. Without di cash.",
@@ -131,7 +131,7 @@ export const pcm: Dict = {
     h1: "Network die? You still collect.",
     b1: "Di moment transfer no gree go, your customer pay you with Trafast. Phone to phone, right there.",
     h2: "One record. Your bank.",
-    b2: "Every Trafast sale settle inside your account di moment you connect back, together with everything else.",
+    b2: "Every Trafast sale go enter your balance together with everything else. You collect am when none of di two phones get internet? Go online before di deadline wey your app show.",
     add: "Add Trafast to your counter",
     talk: "Talk to us",
   },

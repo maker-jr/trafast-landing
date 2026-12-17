@@ -115,7 +115,7 @@ const SECTIONS: LegalSection[] = [
     id: "closing",
     title: "Closing your account",
     paras: [
-      "You can close it at any time in the app. Withdraw your balance first. If any remains, we will return it to a bank account in your name.",
+      "You can close it at any time by asking us through support. Withdraw your balance first. If any remains, we will return it to a bank account in your name.",
       "Money set aside on a phone comes back to your balance when you sign that phone out. That can take two days.",
       "If we close the service down entirely, your money is unaffected. It is held at our partner bank and it remains yours; we will give you at least 30 days’ notice and a way to move it out.",
     ],

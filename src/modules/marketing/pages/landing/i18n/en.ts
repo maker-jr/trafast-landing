@@ -51,7 +51,7 @@ export const en: Dict = {
         ready: "No data on either phone",
         holding: "They swipe, you wait",
         pending: "Phone to phone",
-        done: "Settles when you reconnect",
+        done: "Go online by the deadline",
       },
     },
     noSignal: "No signal",
@@ -94,7 +94,7 @@ export const en: Dict = {
       ],
       [
         "When the network is weak, or gone.",
-        "Not a problem. Your phone was already cleared, so you were always ready. Payments go through as fast as ever, even with no network at all.",
+        "Not a problem. Up to ₦20,000 is already set aside on your phone, so you’re ready. Pay from it straight to their phone, even when neither phone has internet.",
       ],
       [
         "Pay like cash. Without the cash.",
@@ -131,7 +131,7 @@ export const en: Dict = {
     h1: "Network dies? Still paid.",
     b1: "The moment a transfer won’t go, your customer pays you with Trafast. Phone to phone, on the spot.",
     h2: "One record. Your bank.",
-    b2: "Every Trafast sale settles to your account the moment you reconnect, alongside everything else.",
+    b2: "Every Trafast sale joins your balance alongside everything else. Taken with no internet on either phone? Go online before the deadline your app shows.",
     add: "Add Trafast to your counter",
     talk: "Talk to us",
   },

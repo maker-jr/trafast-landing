@@ -56,7 +56,7 @@ export const ha: Dict = {
         ready: "Babu data a kowace waya",
         holding: "Su ja, ka jira",
         pending: "Waya zuwa waya",
-        done: "Zai daidaita idan ka haɗu",
+        done: "Shiga intanet kafin lokacin ƙarshe",
       },
     },
     noSignal: "Babu sigina",
@@ -99,7 +99,7 @@ export const ha: Dict = {
       ],
       [
         "Idan network ya yi rauni, ko ya ɓace.",
-        "Ba matsala. An riga an ba wayarka izini, don haka a shirye kake koyaushe. Biya na wucewa da sauri kamar kullum, ko ba network kwata-kwata.",
+        "Ba matsala. An riga an ajiye har zuwa ₦20,000 a wayarka, don haka a shirye kake. Ka biya daga ciki kai tsaye zuwa wayarsu, ko da babu intanet a wayoyin biyu.",
       ],
       [
         "Biya kamar tsabar kuɗi. Ba tare da tsabar kuɗi.",
@@ -136,7 +136,7 @@ export const ha: Dict = {
     h1: "Network ya mutu? An biya ka.",
     b1: "Da turawa ta ƙi wucewa, kwastomanka na biyan ka da Trafast. Waya zuwa waya, nan take.",
     h2: "Rikodi ɗaya. Bankinka.",
-    b2: "Kowace siyarwa ta Trafast tana shiga asusunka da ka haɗu, tare da sauran komai.",
+    b2: "Kowace siyarwa ta Trafast tana shiga balance ɗinka tare da sauran komai. An biya ka lokacin da babu intanet a wayoyin biyu? Shiga intanet kafin lokacin ƙarshe da manhajarka ta nuna.",
     add: "Saka Trafast a kanta",
     talk: "Yi magana da mu",
   },

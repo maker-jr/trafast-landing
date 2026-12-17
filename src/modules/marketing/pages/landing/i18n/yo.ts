@@ -56,7 +56,7 @@ export const yo: Dict = {
         ready: "Kò sí data lórí fóònù kankan",
         holding: "Wọ́n fà á sókè, o dúró",
         pending: "Fóònù sí fóònù",
-        done: "Yóò wọ àkáǹtì nígbà tí o bá tún so pọ̀",
+        done: "Lọ sórí ayélujára kí àkókò tó tán",
       },
     },
     noSignal: "Kò sí sígínà",
@@ -99,7 +99,7 @@ export const yo: Dict = {
       ],
       [
         "Nígbà tí nẹ́tíwọ́ọ̀kì bá lọ sílẹ̀, tàbí tí ó bá lọ pátápátá.",
-        "Kò sí ìṣòro. A ti fún fóònù rẹ láṣẹ tẹ́lẹ̀, nítorí náà o ti ṣetán nígbà gbogbo. Owó ń kọjá kíákíá bí ìgbà gbogbo, kódà láìsí nẹ́tíwọ́ọ̀kì rárá.",
+        "Kò sí ìṣòro. A ti fi títí dé ₦20,000 pamọ́ sórí fóònù rẹ tẹ́lẹ̀, nítorí náà o ti ṣetán. Sanwó láti inú rẹ̀ tààrà sí fóònù wọn, kódà nígbà tí kò sí ayélujára lórí fóònù méjèèjì.",
       ],
       [
         "Sanwó bí owó ọwọ́. Láìsí owó ọwọ́.",
@@ -136,7 +136,7 @@ export const yo: Dict = {
     h1: "Nẹ́tíwọ́ọ̀kì kú? O ṣì gba owó.",
     b1: "Ní àsìkò tí ìfiránṣẹ́ kò bá lọ, oníbàárà rẹ sanwó fún ọ pẹ̀lú Trafast. Fóònù sí fóònù, níbẹ̀ gan-an.",
     h2: "Àkọsílẹ̀ kan. Báńkì rẹ.",
-    b2: "Gbogbo títà Trafast ń wọ àkáǹtì rẹ ní àsìkò tí o bá tún so pọ̀, pẹ̀lú gbogbo ohun mìíràn.",
+    b2: "Gbogbo títà Trafast ń wọ balance rẹ pẹ̀lú gbogbo ohun mìíràn. Ṣé o gbà á nígbà tí kò sí ayélujára lórí fóònù méjèèjì? Lọ sórí ayélujára kí àkókò ìparí tí ohun èlò rẹ fi hàn tó dé.",
     add: "Fi Trafast sí ibi ìtajà rẹ",
     talk: "Bá wa sọ̀rọ̀",
   },

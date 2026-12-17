@@ -100,7 +100,7 @@ const SECTIONS: LegalSection[] = [
     paras: [
       "A waitlist email is kept until you unsubscribe or we launch and you decide not to join us.",
       "Account data lives as long as your account does. When you close it, we delete what we can and keep only what the law makes us keep. For financial records in Nigeria, that is seven years from your last payment.",
-      "Support conversations are deleted after two years. Device security keys are deleted the moment you sign that phone out.",
+      "We keep each phone’s public security key with your account, so we can show which phone made a payment. It is not a secret and cannot be used to pay.",
     ],
   },
   {
