@@ -45,7 +45,7 @@ const SECTIONS: LegalSection[] = [
     title: "Paying and getting paid",
     paras: [
       "The rule that matters most: you cannot take back a payment once the other side has accepted it. The money is theirs. This is deliberate. It is what makes Trafast work like cash at a counter.",
-      "So check the name and the amount before you approve. We show you both, every time, and once you approve, only the person you paid can send it back.",
+      "So check the name and the amount before you approve. We show you both, every time, and once you approve, you cannot take it back. Three things can change that:",
       "You are responsible for what you pay for. If a seller does not deliver, that is a matter between you and the seller, the same as if you had paid in notes. We will give you the record of the payment to help.",
     ],
     items: [
@@ -97,7 +97,7 @@ const SECTIONS: LegalSection[] = [
     title: "Fees",
     paras: [
       "In-person Trafast payments are free, offline or online.",
-      "Transfers to other banks, and some bills, carry a Trafast fee. VAT is charged on that fee and shown as its own line. We show you the total before you send, never after, and if the fee changes before you confirm, we show you the new total instead of sending. If we ever introduce a new fee, you will see it in the app before it applies, never as a surprise on a statement.",
+      "Transfers to other banks carry a small Trafast fee, with VAT on that fee shown as its own line, and stamp duty where the law requires it. If any other payment carries a charge, the app shows it and the total before you pay. We show you the total before you send, never after, and if the fee changes before you confirm, we show you the new total instead of sending. If we ever introduce a new fee, you will see it in the app before it applies, never as a surprise on a statement.",
     ],
   },
   {

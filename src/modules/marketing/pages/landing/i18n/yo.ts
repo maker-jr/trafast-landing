@@ -174,7 +174,7 @@ export const yo: Dict = {
       ],
       [
         "Ṣé owó iṣẹ́ wà?",
-        "Ìsanwó ojúkojú láàárín àwọn olùlò Trafast jẹ́ ọ̀fẹ́. Ìfiránṣẹ́ sí báńkì mìíràn, àti àwọn owó ìnáwó kan, ní owó iṣẹ́ Trafast kékeré pẹ̀lú VAT, a sì máa ń fi àpapọ̀ rẹ̀ hàn ọ́ nígbà gbogbo kí o tó fi ránṣẹ́.",
+        "Ìsanwó ojúkojú láàárín àwọn olùlò Trafast jẹ́ ọ̀fẹ́. Ìfiránṣẹ́ sí báńkì mìíràn ní owó iṣẹ́ Trafast kékeré pẹ̀lú VAT, àti owó òǹtẹ̀ (stamp duty) níbi tí òfin bá ti béèrè rẹ̀. Bí ìsanwó mìíràn bá ní owó iṣẹ́ kan, a máa fi í hàn ọ́ pẹ̀lú àpapọ̀ rẹ̀ kí o tó sanwó.",
       ],
     ],
   },

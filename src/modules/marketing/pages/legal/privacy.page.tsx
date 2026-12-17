@@ -55,7 +55,7 @@ const SECTIONS: LegalSection[] = [
     title: "What we do not collect",
     paras: ["Some things people expect us to take, that we do not."],
     items: [
-      "Your face or fingerprint. Your phone checks it and tells us yes or no. The biometric never reaches us.",
+      "Your face or fingerprint. Your phone checks it, and for a payment a match lets the app use the payment PIN kept on your phone. We check that PIN. The biometric itself never reaches us.",
       "Your contacts, unless you ask us to find a payee in them, and then only the one you pick.",
       "Your location, beyond the country your phone reports for fraud checks. We do not track where you are.",
       "What you buy. We see that you paid a person or a business, not what was in the bag.",
@@ -69,7 +69,7 @@ const SECTIONS: LegalSection[] = [
       "When either phone has internet, the payment goes through our server on the spot, and we see it then.",
       "When neither phone has internet, the payment is agreed directly between the two phones. Nothing travels to us at that moment, because nothing can. The record is written on both phones at once.",
       "When either phone next has internet, it sends us the record so both statements and balances are up to date. Until then we do not know the payment happened. The person paid has to go online before the deadline their app shows for the money to join their balance.",
-      "Each Trafast receipt carries a code. Anyone holding the receipt can check it at trafast.co/check. The check shows the amount, the date, and each person’s first name and last initial, and nothing else.",
+      "Each receipt for an in-person payment we have settled carries a code. Anyone holding the receipt can check it at trafast.co/check. The check shows the amount, the date, and each person’s first name and last initial, and nothing else.",
     ],
   },
   {
@@ -152,7 +152,7 @@ export default function PrivacyPage() {
         },
         {
           title: "Your face and fingerprint never leave your phone.",
-          body: "Your phone tells us you passed. It never sends us the biometric itself.",
+          body: "Your phone checks it. For a payment, a match releases the payment PIN kept on your phone, and we check the PIN, never the biometric.",
         },
       ]}
       sections={SECTIONS}

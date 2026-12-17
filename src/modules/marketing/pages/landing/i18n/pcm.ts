@@ -169,7 +169,7 @@ export const pcm: Dict = {
       ],
       [
         "Any charge?",
-        "Face-to-face payment between Trafast users na free. Transfer to other banks, and some bills, get small Trafast fee plus VAT, and we go always show you di total before you send.",
+        "Face-to-face payment between Trafast users na free. Transfer to other banks get small Trafast fee plus VAT, and stamp duty where law require am. If any other payment get charge, we go show you di charge and di total before you pay.",
       ],
     ],
   },

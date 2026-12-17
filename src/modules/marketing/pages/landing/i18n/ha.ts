@@ -174,7 +174,7 @@ export const ha: Dict = {
       ],
       [
         "Akwai kuɗin sabis?",
-        "Biyan ido da ido tsakanin masu Trafast kyauta ne. Turawa zuwa wasu bankuna, da wasu kuɗaɗe, na da ƙaramin kuɗin Trafast tare da VAT, kuma koyaushe muna nuna maka jimillar kafin ka tura.",
+        "Biyan ido da ido tsakanin masu Trafast kyauta ne. Turawa zuwa wasu bankuna na da ƙaramin kuɗin Trafast tare da VAT, da harajin tambari (stamp duty) inda doka ta buƙata. Idan wani biyan na da caji, muna nuna maka shi da jimillar kafin ka biya.",
       ],
     ],
   },

@@ -174,7 +174,7 @@ export const ig: Dict = {
       ],
       [
         "Enwere ụgwọ ọrụ?",
-        "Ụgwọ ihu na ihu n’etiti ndị na-eji Trafast bụ n’efu. Nyefe n’ụlọ akụ ndị ọzọ, na ụfọdụ ụgwọ, nwere obere ụgwọ ọrụ Trafast gbakwunyere VAT, anyị na-egosikwa gị ngụkọta ya mgbe niile tupu ị ziga.",
+        "Ụgwọ ihu na ihu n’etiti ndị na-eji Trafast bụ n’efu. Nyefe n’ụlọ akụ ndị ọzọ nwere obere ụgwọ ọrụ Trafast gbakwunyere VAT, na ụtụ stampụ (stamp duty) ebe iwu chọrọ ya. Ọ bụrụ na ịkwụ ụgwọ ọzọ nwere ụgwọ ọrụ, anyị na-egosi gị ya na ngụkọta ya tupu ị kwụọ.",
       ],
     ],
   },

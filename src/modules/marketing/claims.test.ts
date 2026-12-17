@@ -230,6 +230,27 @@ const CLAIMS: { claim: string; old: string[] }[] = [
     ],
   },
   {
+    claim: "Once you approve, only the person you paid can send it back",
+    old: ["only the person you paid can send it back"],
+  },
+  {
+    claim: "Every Trafast receipt carries a check code",
+    old: ["Each Trafast receipt carries a code"],
+  },
+  {
+    claim: "The phone tells us the biometric passed",
+    old: ["tells us yes or no", "Your phone tells us you passed"],
+  },
+  {
+    claim: "Some bills carry a Trafast fee",
+    old: [
+      "and some bills",
+      "da wasu kuɗaɗe",
+      "àti àwọn owó ìnáwó kan",
+      "na ụfọdụ ụgwọ",
+    ],
+  },
+  {
     claim: "The app's own lines in the mock-ups (app spec section 9)",
     old: ["No internet involved", "Cleared to pay up to", "Paid from your balance. No network needed."],
   },
@@ -253,6 +274,13 @@ describe("site claims say what the money rules make true", () => {
       .map(([path]) => path);
     expect(insuring).toEqual([]);
     expect(carriers(["ji ya ma na-echebe ya"])).toEqual([]);
+  });
+
+  it("every language names stamp duty beside the transfer fee", () => {
+    for (const [lang, dict] of Object.entries(dicts)) {
+      const faq = dict.faq.items.map(([, a]) => a).join(" ");
+      expect(faq, lang).toContain("stamp duty");
+    }
   });
 
   it("every language says the money on the phone and swipe up to pay", () => {
