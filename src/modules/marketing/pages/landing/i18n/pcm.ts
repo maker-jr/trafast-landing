@@ -23,9 +23,9 @@ export const pcm: Dict = {
       who: "To Mama Nkechi",
       meta: "Oyingbo Market",
       amount: "Sending",
-      labels: { ready: "Hold to send", holding: "Still hold am…", pending: "Sending offline", done: "E don go" },
+      labels: { ready: "Swipe up to pay", holding: "Swipe up to pay", pending: "Sending offline", done: "E don go" },
       notes: {
-        ready: "Hold am, no tap",
+        ready: "Swipe am, no tap",
         holding: "No mistake send",
         pending: "Phone to phone",
         done: "Mama Nkechi don get am",
@@ -49,9 +49,9 @@ export const pcm: Dict = {
       },
       notes: {
         ready: "No data for any phone",
-        holding: "Dem hold, you wait",
+        holding: "Dem swipe, you wait",
         pending: "Phone to phone",
-        done: "E settle when you connect back",
+        done: "Go online before di deadline",
       },
     },
     noSignal: "No signal",
@@ -75,10 +75,10 @@ export const pcm: Dict = {
     sub: "Send, receive and pay bills as usual. Then pay anybody face to face, instantly, even without network.",
     f0: "Send to any bank. Collect from anybody.",
     f1: "Bills, airtime, any QR. As usual.",
-    f2: "Pay face to face. Instant. Final. No network needed.",
+    f2: "Pay face to face. Instant. No internet needed.",
     line: "See wetin better look like.",
     a0: "No more waka up and down to find network.",
-    a1: "No more fake alert. If e say paid, e don pay.",
+    a1: "No more fake alert. If e say Paid, di money don move.",
     a2: "No more “debited but not credited”.",
     a3: "No more “my data don finish”.",
     a4: "No more holding queue while spinner dey think.",
@@ -90,23 +90,23 @@ export const pcm: Dict = {
     beats: [
       [
         "Your phone pass security check.",
-        "When you dey online, Trafast go run strong security check on your phone by itself. Once e pass, your phone dey cleared to pay up to a safe limit, even without network.",
+        "When you dey online, Trafast go run strong security check on your phone by itself. Once e pass, up to ₦20,000 from your balance go dey set aside for di phone, so you fit pay even when none of di two phones get internet.",
       ],
       [
         "When network weak, or e no dey at all.",
-        "No problem. Your phone don already clear, so you dey ready anytime. Payment go through fast as ever, even without network.",
+        "No problem. Up to ₦20,000 don already dey set aside for your phone, so you dey ready. Pay from am straight to their phone, even when none of di two phones get internet.",
       ],
       [
         "Pay like cash. Without di cash.",
         "Hand over your payment di way you go hand over naira notes: right there, from your phone to their own. No transfer to wait for, no change to find.",
       ],
       [
-        "Instant. Final. No take-back.",
-        "Di moment dem accept, e don finish for both phones. Nothing to confirm, nothing to reverse, no alert to doubt. Cash never disappoint you. Dis one no go disappoint too.",
+        "Instant, for both phones.",
+        "Di moment dem accept, both phones go show di same receipt. If any of di two phones get internet, di money na their own sharp sharp. If none get, e go dey safe for their phone, and e go enter their balance when dem go online before di deadline wey their app show.",
       ],
       [
         "Network come back? Nothing to do.",
-        "Your payment don final di moment e happen. Trafast just arrange your history and make sure your phone ready for next time.",
+        "Your phone go send your payments go by itself, and your statement go catch up. If dem pay you when none of di two phones get internet, just go online before di deadline and di money go enter your balance.",
       ],
     ],
   },
@@ -116,9 +116,9 @@ export const pcm: Dict = {
     h1: "Two phones. One receipt.",
     b1: "Every face-to-face payment dey recorded for both phones di same moment. No screenshot to trust, no alert to wait for. Both of you see di same thing.",
     h2: "Only you fit say yes.",
-    b2: "Every payment dey locked to your face or fingerprint, protected by di strongest security inside your phone. Nobody else fit approve am. Even us.",
+    b2: "Every payment need your payment PIN, and your face or fingerprint fit enter am for you. Di strongest security inside your phone dey protect am. Nobody else fit approve payment. Even us.",
     h3: "Your money, for bank.",
-    b3: "Trafast no dey hold your money. E dey sit for account wey carry your own name for licensed bank, just like any other Nigerian bank account wey you get.",
+    b3: "Licensed partner bank dey hold your balance. Di bank dey keep all Trafast customers money together, and our records show exactly how much be your own, reach di last kobo.",
   },
   biz: {
     eyebrow: "Trafast for Business",
@@ -131,7 +131,7 @@ export const pcm: Dict = {
     h1: "Network die? You still collect.",
     b1: "Di moment transfer no gree go, your customer pay you with Trafast. Phone to phone, right there.",
     h2: "One record. Your bank.",
-    b2: "Every Trafast sale settle inside your account di moment you connect back, together with everything else.",
+    b2: "Every Trafast sale go enter your balance together with everything else. You collect am when none of di two phones get internet? Go online before di deadline wey your app show.",
     add: "Add Trafast to your counter",
     talk: "Talk to us",
   },
@@ -141,11 +141,11 @@ export const pcm: Dict = {
     items: [
       [
         "Na separate wallet I need to fund?",
-        "No. You get one balance, like any bank app. Nothing dey moved or set aside. Trafast just clear your phone to pay from that balance when network no dey.",
+        "No. You get one balance, like any bank app. Up to ₦20,000 from am dey set aside for your phone so you fit pay when none of di two phones get internet. E still be your money, and Trafast go top am up from your balance when you dey online.",
       ],
       [
         "How e dey work without internet at all?",
-        "When you dey online, Trafast run security check on your phone and clear am to pay up to a safe limit. When network go, you pay from your phone to their own directly. No internet needed that moment.",
+        "When you dey online, Trafast go set aside up to ₦20,000 from your balance for your phone. When none of di two phones get internet, you go pay from that money, straight from your phone to their own. No internet needed that moment.",
       ],
       [
         "Di other person need Trafast too?",
@@ -153,7 +153,7 @@ export const pcm: Dict = {
       ],
       [
         "Person fit reverse payment?",
-        "No. Di moment dem accept, e final for both phones. No fake alert, no “debited but not credited”, no reversal after dem don give you wetin you pay for.",
+        "No be di person wey pay fit reverse am. Once dem accept, e don be their own. Three things fit change am: we fit hold payment while we dey check am, payment wey happen when none of di two phones get internet go go back to di payer if di person wey collect no go online on time, and we fit collect money back from sender wey cheat.",
       ],
       [
         "I need to do anything to dey ready?",
@@ -161,15 +161,15 @@ export const pcm: Dict = {
       ],
       [
         "Wetin if I lose my phone?",
-        "Nobody fit pay from am. Every payment need your face or fingerprint, and you fit lock your account from another device di moment you notice.",
+        "Every payment need your payment PIN, so person wey hold your phone no fit pay without am. Tell us through support di moment you notice, and we go help you stop di account. Money wey dey set aside for di lost phone go come back to your balance within two days.",
       ],
       [
         "My money safe?",
-        "Yes. Licensed bank dey hold am for account wey carry your own name, and every payment dey protected by di strongest security inside your phone.",
+        "Yes. Licensed partner bank dey hold am, and every payment need your payment PIN and dey protected by di strongest security inside your phone.",
       ],
       [
         "Any charge?",
-        "Face-to-face payment between Trafast users na free. Transfer to other banks follow di normal bank charge, and we go always show you before you send.",
+        "Face-to-face payment between Trafast users na free. Transfer to other banks fit get small Trafast fee plus VAT, and stamp duty where law require am. If any payment get charge, we go show you di charge and di total before you pay.",
       ],
     ],
   },

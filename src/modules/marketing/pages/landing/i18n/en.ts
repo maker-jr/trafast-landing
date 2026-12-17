@@ -23,9 +23,9 @@ export const en: Dict = {
       who: "To Mama Nkechi",
       meta: "Oyingbo Market",
       amount: "Sending",
-      labels: { ready: "Hold to send", holding: "Keep holding…", pending: "Sending offline", done: "Sent" },
+      labels: { ready: "Swipe up to pay", holding: "Swipe up to pay", pending: "Sending offline", done: "Sent" },
       notes: {
-        ready: "Hold, don’t tap",
+        ready: "Swipe, don’t tap",
         holding: "No accidental sends",
         pending: "Phone to phone",
         done: "Mama Nkechi has it now",
@@ -49,9 +49,9 @@ export const en: Dict = {
       },
       notes: {
         ready: "No data on either phone",
-        holding: "They hold, you wait",
+        holding: "They swipe, you wait",
         pending: "Phone to phone",
-        done: "Settles when you reconnect",
+        done: "Go online by the deadline",
       },
     },
     noSignal: "No signal",
@@ -75,10 +75,10 @@ export const en: Dict = {
     sub: "Send, receive and pay bills like always. Then pay anyone in person, instantly, with no network at all.",
     f0: "Send to any bank. Receive from anyone.",
     f1: "Bills, airtime, any QR. As usual.",
-    f2: "Pay in person. Instant. Final. No network needed.",
+    f2: "Pay in person. Instant. No internet needed.",
     line: "Here’s what better looks like.",
     a0: "No more walking around looking for network.",
-    a1: "No more fake alerts. If it says paid, it’s paid.",
+    a1: "No more fake alerts. If it says Paid, the money moved.",
     a2: "No more “debited but not credited”.",
     a3: "No more “my data is finished”.",
     a4: "No more holding up the queue while a spinner thinks.",
@@ -90,23 +90,23 @@ export const en: Dict = {
     beats: [
       [
         "Your phone passes a security check.",
-        "While you’re online, Trafast automatically puts your phone through a strict security check. Once it passes, it’s cleared to pay up to a safe limit, even with no network at all.",
+        "While you’re online, Trafast automatically puts your phone through a strict security check. Once it passes, up to ₦20,000 of your balance is set aside on it, so you can pay even when neither phone has internet.",
       ],
       [
         "When the network is weak, or gone.",
-        "Not a problem. Your phone was already cleared, so you were always ready. Payments go through as fast as ever, even with no network at all.",
+        "Not a problem. Up to ₦20,000 is already set aside on your phone, so you’re ready. Pay from it straight to their phone, even when neither phone has internet.",
       ],
       [
         "Pay like cash. Without the cash.",
         "Hand over your payment the way you’d hand over notes: right there, from your phone to theirs. No transfer to wait on, no change to find.",
       ],
       [
-        "Instant. Final. No take-backs.",
-        "The moment they accept, it’s done, on both phones. Nothing to confirm, nothing to reverse, no alert to doubt. Cash never disappointed you. Neither will this.",
+        "Instant, on both phones.",
+        "The moment they accept, both phones show the same receipt. If either phone has internet, the money is theirs there and then. If neither has, it waits safely on their phone and joins their balance when they go online, before the deadline their app shows.",
       ],
       [
         "Back online? Nothing to do.",
-        "Your payment was final the moment it happened. Trafast simply tidies up your history and makes sure your phone is ready for next time.",
+        "Your phone sends your payments through by itself, and your statement catches up. If you were paid while neither phone had internet, going online before the deadline is all it takes for the money to join your balance.",
       ],
     ],
   },
@@ -116,9 +116,9 @@ export const en: Dict = {
     h1: "Two phones. One receipt.",
     b1: "Every in-person payment is recorded on both phones at the same moment. No screenshots to trust, no alert to wait for. You both see the same thing.",
     h2: "Only you can say yes.",
-    b2: "Every payment is locked to your face or fingerprint and protected by the strongest security built into your phone. No one else can authorise it. Not even us.",
+    b2: "Every payment needs your payment PIN, and your face or fingerprint can enter it for you. The strongest security built into your phone protects it. No one else can authorise a payment. Not even us.",
     h3: "Your money, at a bank.",
-    b3: "Trafast never holds your money. It sits in an account in your own name at a licensed bank, just like any other Nigerian bank account you own.",
+    b3: "Your balance is held at a licensed partner bank. It keeps Trafast customers’ money together, and our records show exactly how much is yours, to the kobo.",
   },
   biz: {
     eyebrow: "Trafast for Business",
@@ -131,7 +131,7 @@ export const en: Dict = {
     h1: "Network dies? Still paid.",
     b1: "The moment a transfer won’t go, your customer pays you with Trafast. Phone to phone, on the spot.",
     h2: "One record. Your bank.",
-    b2: "Every Trafast sale settles to your account the moment you reconnect, alongside everything else.",
+    b2: "Every Trafast sale joins your balance alongside everything else. Taken with no internet on either phone? Go online before the deadline your app shows.",
     add: "Add Trafast to your counter",
     talk: "Talk to us",
   },
@@ -141,11 +141,11 @@ export const en: Dict = {
     items: [
       [
         "Is this a separate wallet I have to fund?",
-        "No. You have one balance, like any bank app. Nothing is moved or set aside. Trafast simply clears your phone to pay from that balance when there’s no network.",
+        "No. You have one balance, like any bank app. Up to ₦20,000 of it is set aside on your phone so you can pay when neither phone has internet. It is still your money, and Trafast tops it back up from your balance when you’re online.",
       ],
       [
         "How does it work with no internet at all?",
-        "While you’re online, Trafast runs a security check on your phone and clears it to pay up to a safe limit. When the network goes, you pay from your phone to theirs directly. No internet is needed at that moment.",
+        "While you’re online, Trafast sets aside up to ₦20,000 of your balance on your phone. When neither phone has internet, you pay from that money, straight from your phone to theirs. No internet is needed at that moment.",
       ],
       [
         "Does the other person need Trafast too?",
@@ -153,7 +153,7 @@ export const en: Dict = {
       ],
       [
         "Can a payment be reversed?",
-        "No. The moment they accept, it’s final on both phones. No fake alerts, no “debited but not credited”, no reversals after you’ve been given what you paid for.",
+        "Not by the person who paid. Once they accept, it’s theirs. Three things can change that: we can hold a payment while we check it, a payment made while neither phone had internet goes back to the payer if the receiver doesn’t go online in time, and we can recover money from a sender who cheated.",
       ],
       [
         "Do I need to do anything to be ready?",
@@ -161,15 +161,15 @@ export const en: Dict = {
       ],
       [
         "What if I lose my phone?",
-        "Nobody can pay from it. Every payment needs your face or fingerprint, and you can lock your account from another device the moment you notice.",
+        "Every payment needs your payment PIN, so someone holding your phone can’t pay without it. Tell us the moment you notice, through support, and we’ll help you stop the account. Money set aside on the lost phone comes back to your balance within two days.",
       ],
       [
         "Is my money safe?",
-        "Yes. It’s held by a licensed bank in an account in your own name, and every payment is protected by the strongest security built into your phone.",
+        "Yes. A licensed partner bank holds it, and every payment needs your payment PIN and is protected by the strongest security built into your phone.",
       ],
       [
         "Is there a fee?",
-        "In-person payments between Trafast users are free. Transfers to other banks follow the standard bank charge, which we always show you before you send.",
+        "In-person payments between Trafast users are free. Transfers to other banks can carry a small Trafast fee plus VAT, and stamp duty where the law requires it. If a payment carries a charge, we show it and the total before you pay.",
       ],
     ],
   },

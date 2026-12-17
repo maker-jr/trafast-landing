@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import "../landing/landing.css";
 
 /**
- * Shared shell for Terms and Privacy: sticky nav, hero, a sticky table of
+ * Shared shell for the legal documents: sticky nav, hero, a sticky table of
  * contents on wide screens, numbered sections, and a dark contact block.
  */
 
@@ -16,8 +16,15 @@ export type LegalSection = {
   limits?: { label: string; value: string; accent?: boolean }[];
 };
 
+const DOCUMENTS = [
+  { to: "/terms", label: "Terms" },
+  { to: "/privacy", label: "Privacy" },
+  { to: "/offline-terms", label: "Offline payment terms" },
+  { to: "/deposit-protection", label: "Deposit protection" },
+] as const;
+
 type Props = {
-  kind: "Terms" | "Privacy";
+  kind: (typeof DOCUMENTS)[number]["label"];
   effective: string;
   headline: React.ReactNode;
   intro: string;
@@ -484,6 +491,13 @@ export default function LegalPage({
               color: "#8C8177",
             }}
           >
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 22px", marginBottom: 14 }}>
+              {DOCUMENTS.filter((d) => d.label !== kind).map((d) => (
+                <Link key={d.to} to={d.to} className="tf-textlink" style={{ color: "#6E6459" }}>
+                  {d.label}
+                </Link>
+              ))}
+            </div>
             Trafast Technologies Ltd · Abuja, Nigeria. Funds held at a licensed
             partner bank.
           </div>

@@ -67,9 +67,9 @@ function phoneVals(beat: number, phase: number): PhoneVals {
         ? "Security check passed"
         : "Running security check…",
     readySub: offline
-      ? "Cleared to pay up to ₦30,000"
+      ? "₦20,000 on this phone"
       : ready
-        ? "Cleared to pay up to ₦30,000 without network"
+        ? "₦20,000 on this phone, no internet needed"
         : "Verifying this phone",
     bars: [bar, bar, bar, bar],
     link: beat === 2 && phase === 0,
@@ -77,13 +77,13 @@ function phoneVals(beat: number, phase: number): PhoneVals {
     nearTitle: confirm ? "Ada Obi" : "Reaching Ada’s phone",
     nearSub: confirm
       ? "8106 4420 31"
-      : "No internet involved — the phones are talking to each other.",
+      : "The phones are talking to each other.",
     nearFoot: confirm
-      ? "Paid from your balance. No network needed."
+      ? "Paid from the money on this phone."
       : "Keep the phones close.",
     holdWidth: holding ? "100%" : "0%",
     holdColor: holding ? "#FBF8F2" : "#2A211B",
-    holdLabel: holding ? "Paying…" : "Hold to pay",
+    holdLabel: holding ? "Paying…" : "Swipe up to pay",
   };
 }
 

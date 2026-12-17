@@ -47,6 +47,7 @@ const SECTIONS: LegalSection[] = [
       "Who you are: your name, date of birth, phone number, email and the ID document your tier requires. Nigerian law requires this of every financial service.",
       "What you pay: the amount, the date, and who was on the other side. This is your statement, and you can see every line of it in the app.",
       "Your phone: the device model and a security key your phone generates. We use this to confirm the same phone is still yours.",
+      "The internet address your phone used each time it sent us payments or checked one with us. We keep it so a person reviewing a suspicious payment can see where it came from.",
     ],
   },
   {
@@ -54,7 +55,7 @@ const SECTIONS: LegalSection[] = [
     title: "What we do not collect",
     paras: ["Some things people expect us to take, that we do not."],
     items: [
-      "Your face or fingerprint. Your phone checks it and tells us yes or no. The biometric never reaches us.",
+      "Your face or fingerprint. Your phone checks it, and for a payment a match lets the app use the payment PIN kept on your phone. We check that PIN. The biometric itself never reaches us.",
       "Your contacts, unless you ask us to find a payee in them, and then only the one you pick.",
       "Your location, beyond the country your phone reports for fraud checks. We do not track where you are.",
       "What you buy. We see that you paid a person or a business, not what was in the bag.",
@@ -65,8 +66,10 @@ const SECTIONS: LegalSection[] = [
     title: "Offline payments",
     paras: [
       "This is the part that is specific to Trafast, so it deserves its own section.",
-      "When you pay with no network, the payment is agreed directly between two phones. Nothing travels to us at that moment, because nothing can. The record is written on both phones at once, and that record is what makes it final.",
-      "When either phone next has a network, it sends us the record so your statement and balance are up to date. If you were offline for two days, we learn about those payments two days late. That does not change whether they happened. They were already final.",
+      "When either phone has internet, the payment goes through our server on the spot, and we see it then.",
+      "When neither phone has internet, the payment is agreed directly between the two phones. Nothing travels to us at that moment, because nothing can. The record is written on both phones at once.",
+      "When either phone next has internet, it sends us the record so both statements and balances are up to date. Until then we do not know the payment happened. The person paid has to go online before the deadline their app shows for the money to join their balance.",
+      "Each receipt for an in-person payment we have settled carries a code. Anyone holding the receipt can check it at trafast.co/check. The check shows the amount, the date, and each person’s first name and last initial, and nothing else.",
     ],
   },
   {
@@ -85,7 +88,7 @@ const SECTIONS: LegalSection[] = [
     title: "Who else sees it",
     paras: ["A short list, and it does not include advertisers."],
     items: [
-      "Our partner financial institution, which holds and insures your balance.",
+      "Our partner bank, which holds your balance.",
       "The banks and payment networks on the other side of a transfer, which need the name and the amount to accept it.",
       "Identity and fraud services, to check that your ID is real and your account is not being taken over.",
       "Regulators and courts, when the law requires it. We tell you when we are allowed to.",
@@ -97,7 +100,7 @@ const SECTIONS: LegalSection[] = [
     paras: [
       "A waitlist email is kept until you unsubscribe or we launch and you decide not to join us.",
       "Account data lives as long as your account does. When you close it, we delete what we can and keep only what the law makes us keep. For financial records in Nigeria, that is seven years from your last payment.",
-      "Support conversations are deleted after two years. Device security keys are deleted the moment you sign that phone out.",
+      "We keep each phone’s public security key with your account, so we can show which phone made a payment. It is not a secret and cannot be used to pay.",
     ],
   },
   {
@@ -127,7 +130,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       kind="Privacy"
-      effective="8 September 2026"
+      effective="17 December 2026"
       headline={
         <>
           Your money is
@@ -145,11 +148,11 @@ export default function PrivacyPage() {
         },
         {
           title: "Offline payments stay on your phone.",
-          body: "When you pay with no network, the record lives on both phones. We only see it once you reconnect.",
+          body: "When neither phone has internet, the record lives on both phones. We only see it once one of them is back online.",
         },
         {
           title: "Your face and fingerprint never leave your phone.",
-          body: "Your phone tells us you passed. It never sends us the biometric itself.",
+          body: "Your phone checks it. For a payment, a match releases the payment PIN kept on your phone, and we check the PIN, never the biometric.",
         },
       ]}
       sections={SECTIONS}

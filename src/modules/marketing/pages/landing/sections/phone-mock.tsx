@@ -897,7 +897,7 @@ export default function PhoneMock({ v }: { v: PhoneVals }) {
                 marginTop: 24,
               }}
             >
-              Today, 9:41 · Instant · Final
+              Today, 9:41 · Paid offline
             </div>
           </div>
           <div

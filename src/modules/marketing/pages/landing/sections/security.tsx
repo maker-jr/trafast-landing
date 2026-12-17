@@ -149,7 +149,7 @@ function TwoPhonesArt() {
         >
           ₦4,500
         </div>
-        <div style={{ fontSize: 11.5, fontWeight: 600, color: "#8C8177" }}>9:41:07 · Final</div>
+        <div style={{ fontSize: 11.5, fontWeight: 600, color: "#8C8177" }}>9:41:07 · Paid</div>
       </div>
     </div>
   );
@@ -379,7 +379,7 @@ function BiometricArt() {
               }}
             />
             <span style={{ position: "relative", animation: "tf-holdLbl 6s ease-in-out infinite" }}>
-              Hold to pay
+              Swipe up to pay
             </span>
           </div>
         </div>
