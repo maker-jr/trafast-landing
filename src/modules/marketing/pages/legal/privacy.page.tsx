@@ -3,8 +3,8 @@ import LegalPage, { type LegalSection } from "./legal-page";
 /**
  * Section 01 describes this website as it actually is today, and was written
  * against the code rather than from the design handoff: a waitlist form that
- * posts one email address to Resend, cookieless analytics, and a language
- * preference kept on the visitor's own device.
+ * stores one phone number in the site's own Netlify Blobs store, and
+ * cookieless analytics. The font is self-hosted, so no font service sees visitors.
  *
  * Sections 02 onwards describe the app, and take effect when it launches.
  * They came from the handoff and still need a lawyer's eye before then.
@@ -14,13 +14,12 @@ const SECTIONS: LegalSection[] = [
     id: "site",
     title: "This website, today",
     paras: [
-      "The Trafast app has not launched. Right now this site does one thing: it takes an email address so we can tell you when it does. That is worth separating from everything below, which describes the app.",
+      "The Trafast app has not launched. Right now this site does one thing: it takes a phone number so we can text you when it does. That is worth separating from everything below, which describes the app.",
       "We use no cookies, so there is no banner to dismiss. Nothing here follows you to another site.",
     ],
     items: [
-      "Your email address, if you join the waitlist. It is held by Resend, our email provider, so we can send you one announcement on launch day. Every email we send carries an unsubscribe link, and leaving the list deletes the address.",
-      "Anonymous usage statistics, through Umami: which sections of the page people reach, which language they choose, whether they open the waitlist. No cookies, no device fingerprint, nothing that can be traced back to a person.",
-      "Your language choice, saved in your browser on your own device. It never reaches us.",
+      "Your phone number, if you join the waitlist, with the date you joined. It is kept in storage at Netlify, who host this site, so we can send you one text on launch day. Write to hello@trafast.co and we will delete it.",
+      "Anonymous usage statistics, through Umami: which sections of the page people reach, whether they open the sign-up, how long the page is in use. No cookies, no device fingerprint, nothing that can be traced back to a person. Your phone number is never part of them.",
       "Standard server records kept by Netlify, who host the site, including the IP address a request came from. Your IP is also used for a moment to rate-limit the signup form, and is not stored by us.",
     ],
   },
@@ -28,12 +27,12 @@ const SECTIONS: LegalSection[] = [
     id: "processors",
     title: "Who processes it, and where",
     paras: [
-      "Three companies handle data on our behalf for this website. All three are outside Nigeria, which the Nigeria Data Protection Act permits provided we tell you, so here it is.",
+      "Two companies handle data on our behalf for this website. Both are outside Nigeria, which the Nigeria Data Protection Act permits provided we tell you, so here it is.",
+      "To send the launch text, the numbers will pass through an SMS provider. We will name it here before we send anything.",
     ],
     items: [
-      "Resend, in the United States, holds the waitlist email addresses.",
+      "Netlify, in the United States, hosts the site, holds the waitlist phone numbers and keeps the server records.",
       "Umami, in the European Union, receives the anonymous usage statistics.",
-      "Netlify, in the United States, hosts the site and keeps the server records.",
     ],
   },
   {
@@ -85,7 +84,7 @@ const SECTIONS: LegalSection[] = [
     title: "Who else sees it",
     paras: ["A short list, and it does not include advertisers."],
     items: [
-      "Our partner financial institution, which holds and insures your balance.",
+      "BuyPower Microfinance Bank, which holds your balance.",
       "The banks and payment networks on the other side of a transfer, which need the name and the amount to accept it.",
       "Identity and fraud services, to check that your ID is real and your account is not being taken over.",
       "Regulators and courts, when the law requires it. We tell you when we are allowed to.",
@@ -95,7 +94,7 @@ const SECTIONS: LegalSection[] = [
     id: "keep",
     title: "How long we keep it",
     paras: [
-      "A waitlist email is kept until you unsubscribe or we launch and you decide not to join us.",
+      "A waitlist phone number is kept until you ask us to remove it, or until we launch and you decide not to join us.",
       "Account data lives as long as your account does. When you close it, we delete what we can and keep only what the law makes us keep. For financial records in Nigeria, that is seven years from your last payment.",
       "Support conversations are deleted after two years. Device security keys are deleted the moment you sign that phone out.",
     ],
@@ -127,7 +126,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       kind="Privacy"
-      effective="8 September 2026"
+      effective="25 December 2026"
       headline={
         <>
           Your money is

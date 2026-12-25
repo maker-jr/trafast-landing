@@ -1,0 +1,46 @@
+/* Terms and Privacy. Kept apart from the landing page, which has its own sheet. */
+
+.tf-legal-page {
+  background: #FBF8F2;
+  color: #2A211B;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tf-legal-page a {
+  color: #2A211B;
+  text-decoration: none;
+}
+.tf-legal-page a:hover {
+  color: #8A5233;
+}
+.tf-legal-page a.tf-toclink:hover {
+  color: #2A211B;
+}
+.tf-legal-page a.tf-cta-amber:hover {
+  background: #EDA818;
+  color: #2A211B;
+}
+.tf-legal-page a.tf-textlink:hover,
+.tf-legal-page .tf-textlink:hover {
+  color: #F5B32C;
+}
+
+@media (max-width: 900px) {
+  /* minmax(0,…) not 1fr: a plain 1fr floors at min-content, and the limit
+     tiles were forcing the column wider than the screen. */
+  .tf-legal-page [data-m="grid"] { grid-template-columns: minmax(0, 1fr) !important; gap: 0 !important; }
+  .tf-legal-page [data-m="toc"] { position: static !important; display: none !important; }
+  .tf-legal-page [data-m="pad"] { padding-left: 24px !important; padding-right: 24px !important; }
+  .tf-legal-page [data-m="hero"] { padding: 48px 24px 40px !important; }
+  .tf-legal-page nav { padding: 16px 24px !important; }
+  .tf-legal-page [data-m="grid"] > div:last-child { padding-left: 24px !important; padding-right: 24px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tf-legal-page * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

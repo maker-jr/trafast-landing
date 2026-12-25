@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import "../landing/landing.css";
+import "./legal.css";
 
 /**
  * Shared shell for Terms and Privacy: sticky nav, hero, a sticky table of
@@ -44,7 +44,7 @@ export default function LegalPage({
 
   return (
     <div
-      className="tf-landing tf-legal-page"
+      className="tf-legal-page"
       style={{ minHeight: "100vh", background: "#FBF8F2", color: "#2A211B" }}
     >
       <nav
@@ -484,8 +484,8 @@ export default function LegalPage({
               color: "#8C8177",
             }}
           >
-            Trafast Technologies Ltd · Abuja, Nigeria. Funds held at a licensed
-            partner bank.
+            Paumate Labs Ltd, RC 9495883, Abuja, Nigeria. Money held by BuyPower
+            Microfinance Bank.
           </div>
         </div>
       </div>

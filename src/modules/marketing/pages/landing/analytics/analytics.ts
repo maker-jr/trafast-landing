@@ -4,7 +4,7 @@
  * this file and the script tag in index.html, nothing else.
  *
  * Two rules, both load-bearing:
- *   - Never pass anything that identifies a person. No email addresses, ever.
+ *   - Never pass anything that identifies a person. No phone numbers, ever.
  *   - Never throw. A blocked or missing tracker must not break the page.
  */
 
@@ -16,22 +16,22 @@ declare global {
   }
 }
 
-/** The sections worth knowing someone reached. Fewer than the page has, on purpose. */
+/** The sections worth knowing someone reached, in page order. */
 export type TrackedSection =
-  | "everyday"
+  | "moment"
   | "how_it_works"
+  | "security"
   | "business"
-  | "footer";
+  | "bills"
+  | "questions"
+  | "close";
 
 export type AnalyticsEvent =
   | { name: "section_reached"; props: { section: TrackedSection } }
-  | { name: "waitlist_opened"; props: { trigger: "nav" | "hero" | "business" } }
-  | { name: "waitlist_submitted"; props?: never }
+  | { name: "waitlist_opened"; props: { trigger: "hero" | "counter" | "till" } }
+  | { name: "waitlist_submitted"; props: { from: "hero" | "counter" | "till" | "end" } }
   | { name: "waitlist_failed"; props: { reason: "network" | "validation" | "server" } }
-  | { name: "language_changed"; props: { to: string } }
-  | { name: "audience_switched"; props: { to: "personal" | "business" } }
-  | { name: "faq_opened"; props: { index: number } }
-  | { name: "back_to_top_used"; props?: never }
+  | { name: "bill_card_opened"; props: { card: "bank" | "light" | "air" | "tv" } }
   | { name: "engaged_time"; props: { seconds: number } };
 
 /**

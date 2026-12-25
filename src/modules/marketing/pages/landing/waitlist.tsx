@@ -1,24 +1,44 @@
 import { createContext, useContext, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { track } from "./analytics/analytics";
-import type { FormEvent, ReactNode } from "react";
+import type { FormEvent, ReactNode, RefObject } from "react";
 
-export type WaitlistStatus = "idle" | "pending" | "error" | "done";
+/**
+ * One sign-up for the whole page, and one number typed once. Every button opens
+ * the phone field where it stands; one field is open at a time, and whatever
+ * was typed carries over. The close has its field open from the start.
+ */
+
+/** The buttons that open a field in place. */
+export type Slot = "hero" | "counter" | "till";
+/** Everywhere a number can be sent from. */
+export type Source = Slot | "end";
+
+type Step = "closed" | "asking" | "pending" | "joined";
 
 type Outcome =
   /** `stored` is false for submissions the server silently dropped, such as bots. */
   | { ok: true; stored: boolean }
   | { ok: false; message: string; reason: "network" | "validation" | "server" };
 
-const GENERIC_FAILURE = "We couldn’t save your email just now. Please try again.";
+const ASK_FOR_NUMBER = "Enter your phone number, like 803 000 0000";
+const GENERIC_FAILURE = "We couldn’t save your number just now. Please try again.";
+
+/** Same rule as the server: a Nigerian mobile number, however it was typed. */
+function isNigerianMobile(input: string): boolean {
+  const d = input.replace(/\D/g, "").replace(/^234/, "").replace(/^0/, "");
+  return /^[789]\d{9}$/.test(d);
+}
 
 /**
  * Posts to our own path rather than a vendor directly, so moving the waitlist
  * behind the Trafast backend later is a routing change, not a UI change.
  */
 async function postWaitlist(input: {
-  email: string;
+  phone: string;
   company: string;
   elapsedMs: number;
+  from: Source;
 }): Promise<Outcome> {
   let response: Response;
   try {
@@ -49,58 +69,91 @@ async function postWaitlist(input: {
 }
 
 function useWaitlistState() {
-  const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<WaitlistStatus>("idle");
-  const [error, setError] = useState("");
-
-  const honeypotRef = useRef<HTMLInputElement>(null);
+  const [step, setStep] = useState<Step>("closed");
+  const [at, setAt] = useState<Source | null>(null);
+  const [phone, setPhone] = useState("");
+  const [say, setSay] = useState<{ at: Source; text: string } | null>(null);
   const openedAt = useRef(Date.now());
 
-  const onEmailChange = (value: string) => {
-    setEmail(value);
-    // Clear a stale failure as soon as they start correcting it.
-    if (status === "error") {
-      setStatus("idle");
-      setError("");
-    }
+  const fields: Record<Slot, RefObject<HTMLInputElement | null>> = {
+    hero: useRef<HTMLInputElement>(null),
+    counter: useRef<HTMLInputElement>(null),
+    till: useRef<HTMLInputElement>(null),
   };
 
-  const onSubmit = async (e: FormEvent) => {
-    e.preventDefault();
-    if (status === "pending") return;
+  /**
+   * Rendered and focused inside the tap itself: iPhones only bring the
+   * keyboard up for a focus that happens during the user's gesture.
+   */
+  const open = (slot: Slot) => {
+    flushSync(() => {
+      setStep("asking");
+      setAt(slot);
+      setSay(null);
+    });
+    fields[slot].current?.focus({ preventScroll: true });
+    track("waitlist_opened", { trigger: slot });
+  };
 
-    setStatus("pending");
-    setError("");
+  const type = (value: string) => {
+    setPhone(value.replace(/[^0-9 +]/g, "").slice(0, 17));
+    setSay(null);
+  };
+
+  const submit = async (e: FormEvent<HTMLFormElement>, from: Source) => {
+    e.preventDefault();
+    if (step === "pending" || step === "joined") return;
+
+    if (!isNigerianMobile(phone)) {
+      setSay({ at: from, text: ASK_FOR_NUMBER });
+      return;
+    }
+
+    const company = String(new FormData(e.currentTarget).get("company") ?? "");
+    const before = step;
+    setStep("pending");
+    setAt(from);
+    setSay(null);
 
     const outcome = await postWaitlist({
-      email: email.trim(),
-      company: honeypotRef.current?.value ?? "",
+      phone,
+      company,
       elapsedMs: Date.now() - openedAt.current,
+      from,
     });
 
     if (outcome.ok) {
-      setStatus("done");
+      setStep("joined");
       // Only a submission the server actually stored counts as a signup.
-      if (outcome.stored) track("waitlist_submitted");
+      if (outcome.stored) track("waitlist_submitted", { from });
     } else {
-      setStatus("error");
-      setError(outcome.message);
+      setStep(before === "closed" ? "closed" : "asking");
+      setSay({ at: from, text: outcome.message });
       track("waitlist_failed", { reason: outcome.reason });
     }
   };
 
-  return { email, onEmailChange, status, error, onSubmit, honeypotRef };
+  const joined = step === "joined";
+  const pending = step === "pending";
+
+  return {
+    phone,
+    type,
+    open,
+    submit,
+    fields,
+    joined,
+    pending,
+    /** The field is showing at this slot. */
+    isOpen: (slot: Slot) => (step === "asking" || step === "pending") && at === slot,
+    sayAt: (where: Source) => (say?.at === where ? say.text : ""),
+  };
 }
 
 type WaitlistValue = ReturnType<typeof useWaitlistState>;
 
 const WaitlistContext = createContext<WaitlistValue | null>(null);
 
-/**
- * One waitlist for the whole page. The footer form and the sheet are two ways
- * into the same signup, so joining from either has to leave both showing the
- * same thing.
- */
 export function WaitlistProvider({ children }: { children: ReactNode }) {
   const value = useWaitlistState();
   return (
@@ -113,4 +166,74 @@ export function useWaitlist(): WaitlistValue {
   const value = useContext(WaitlistContext);
   if (!value) throw new Error("useWaitlist must be used inside a WaitlistProvider");
   return value;
+}
+
+const JOINED = "You’re on the list. We’ll text you when it’s live.";
+
+/** The field itself: +234, the number, Join. Shared by every slot and the close. */
+export function PhoneForm({
+  from,
+  inputRef,
+}: {
+  from: Source;
+  inputRef?: RefObject<HTMLInputElement | null>;
+}) {
+  const w = useWaitlist();
+  return (
+    <form className="th-form" onSubmit={(e) => w.submit(e, from)} noValidate>
+      <span>+234</span>
+      <input
+        ref={inputRef}
+        type="tel"
+        inputMode="numeric"
+        autoComplete="tel-national"
+        aria-label="Your phone number"
+        placeholder="803 000 0000"
+        value={w.phone}
+        onChange={(e) => w.type(e.target.value)}
+      />
+      {/* Bots fill every field they find; people never see this one. */}
+      <input
+        className="th-hp"
+        name="company"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+      />
+      <button type="submit" disabled={w.pending} aria-busy={w.pending}>
+        {w.pending ? "Joining…" : "Join"}
+      </button>
+    </form>
+  );
+}
+
+export function Joined({ className = "th-done" }: { className?: string }) {
+  return (
+    <div className={className} role="status">
+      {JOINED}
+    </div>
+  );
+}
+
+/** A button that becomes the field where it stands, then becomes the thank-you. */
+export function JoinSlot({ slot, label }: { slot: Slot; label: string }) {
+  const w = useWaitlist();
+  return (
+    <>
+      <div className="th-act">
+        {w.joined ? (
+          <Joined />
+        ) : w.isOpen(slot) ? (
+          <PhoneForm from={slot} inputRef={w.fields[slot]} />
+        ) : (
+          <button type="button" className="th-cta" onClick={() => w.open(slot)}>
+            {label}
+          </button>
+        )}
+      </div>
+      <div className="th-say" role="status">
+        {w.sayAt(slot)}
+      </div>
+    </>
+  );
 }

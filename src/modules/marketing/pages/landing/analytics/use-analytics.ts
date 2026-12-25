@@ -3,10 +3,13 @@ import { track, type TrackedSection } from "./analytics";
 
 /** Sections we report on, and the DOM hook that identifies each one. */
 const SECTION_SELECTORS: { section: TrackedSection; selector: string }[] = [
-  { section: "everyday", selector: "[data-story]" },
+  { section: "moment", selector: "#moment" },
   { section: "how_it_works", selector: "#how-it-works" },
+  { section: "security", selector: "#security" },
   { section: "business", selector: "#business" },
-  { section: "footer", selector: "[data-m='close']" },
+  { section: "bills", selector: "#bills" },
+  { section: "questions", selector: "#questions" },
+  { section: "close", selector: "#join" },
 ];
 
 /**
@@ -35,7 +38,9 @@ export function useSectionTracking() {
           observer.unobserve(entry.target);
         }
       },
-      { threshold: 0.2 }
+      // Counted once its top reaches the middle of the screen. Not a visible
+      // fraction: the scroll scenes are several screens tall, and never 20% in view.
+      { rootMargin: "0px 0px -50% 0px", threshold: 0 }
     );
 
     pending.forEach((_, el) => observer.observe(el));

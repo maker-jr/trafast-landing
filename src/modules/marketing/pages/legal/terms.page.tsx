@@ -5,6 +5,9 @@ import LegalPage, { type LegalSection } from "./legal-page";
  * terms actually govern today is the waitlist. Everything after it came from
  * the design handoff and describes the app at launch.
  *
+ * The company, the bank, the limits and the fees follow the "Trafast Site"
+ * design (December 2026) so this page agrees with the landing page.
+ *
  * The specifics below — eligibility, the tier limits, retention periods,
  * notice periods, the CBN escalation route — are business and legal facts that
  * cannot be checked against this repository. They need a lawyer's sign-off
@@ -15,7 +18,7 @@ const SECTIONS: LegalSection[] = [
     id: "now",
     title: "What this covers today",
     paras: [
-      "The Trafast app has not launched. Today this site offers one thing: a waitlist. Giving us your email means you are asking to hear from us on launch day, and nothing more. You can leave the list from any email we send.",
+      "The Trafast app has not launched. Today this site offers one thing: a waitlist. Giving us your phone number means you are asking for a text from us on launch day, and nothing more. To leave the list, write to hello@trafast.co and we will delete the number.",
       "The sections below are the agreement for the app itself. They take effect when it launches and you open an account, not before.",
     ],
   },
@@ -23,7 +26,7 @@ const SECTIONS: LegalSection[] = [
     id: "who",
     title: "Who we are",
     paras: [
-      "Trafast is operated by Trafast Technologies Ltd, registered in Abuja, Nigeria. We are a payment service, not a bank. We do not hold your money: your balance sits in an account in your own name at our licensed partner bank.",
+      "Trafast is operated by Paumate Labs Ltd (RC 9495883), registered in Abuja, Nigeria. We are a payment service, not a bank. Your balance is held by BuyPower Microfinance Bank, which is licensed by the Central Bank of Nigeria. Deposits there are insured by the NDIC, up to ₦2 million.",
       "Using the app means you accept these terms. If you do not accept them, do not use the app, and tell us why, because that is useful to us.",
     ],
   },
@@ -54,11 +57,12 @@ const SECTIONS: LegalSection[] = [
     title: "Limits",
     paras: [
       "Limits exist to protect you, and they apply to everyone.",
-      "These are the Tier 2 limits. You can raise them in the app by completing a Tier 3 upgrade. We may lower a limit temporarily if something about an account looks wrong, and you will see it in the app when we do.",
+      "When both phones are offline, you can pay out up to ₦20,000 a day. There is no offline limit on what you can receive. When at least one of the two phones has a network, only your tier limit applies.",
+      "The ₦200,000 a day is the Tier 2 limit. Tier 1 is ₦50,000 and Tier 3 is ₦5,000,000. You can raise yours in the app by verifying for the next tier. We may lower a limit temporarily if something about an account looks wrong, and you will see it in the app when we do.",
     ],
     limits: [
-      { label: "Each offline session", value: "₦30,000", accent: true },
-      { label: "Each day, online and off", value: "₦100,000" },
+      { label: "Each day, both phones offline", value: "₦20,000", accent: true },
+      { label: "Each day, online and off", value: "₦200,000" },
     ],
   },
   {
@@ -85,7 +89,7 @@ const SECTIONS: LegalSection[] = [
     id: "fees",
     title: "Fees",
     paras: [
-      "In-person Trafast payments are free, offline or online.",
+      "A Trafast payment costs ₦10 for any amount up to ₦50,000, and ₦50 above that, offline or online. The person paying covers it, and sees it before they send. Business accounts pay 0.5% of what they receive.",
       "Transfers to other banks carry the standard interbank charge, which we show you before you send, never after. If we ever introduce a new fee, you will see it in the app before it applies, never as a surprise on a statement.",
     ],
   },
@@ -105,7 +109,7 @@ const SECTIONS: LegalSection[] = [
     title: "Closing your account",
     paras: [
       "You can close it at any time in the app. Withdraw your balance first. If any remains, we will return it to a bank account in your name.",
-      "If we close the service down entirely, your money is unaffected. It is held at our partner institution and it remains yours; we will give you at least 30 days’ notice and a way to move it out.",
+      "If we close the service down entirely, your money is unaffected. It is held at BuyPower Microfinance Bank and it remains yours; we will give you at least 30 days’ notice and a way to move it out.",
     ],
   },
   {
@@ -129,7 +133,7 @@ export default function TermsPage() {
   return (
     <LegalPage
       kind="Terms"
-      effective="8 September 2026"
+      effective="25 December 2026"
       headline={
         <>
           What you can
