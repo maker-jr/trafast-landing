@@ -4,9 +4,9 @@ import "./landing.css";
 import Hero from "./sections/hero";
 import Moment from "./sections/moment";
 import Answer from "./sections/answer";
-import Safety from "./sections/safety";
 import Shop from "./sections/shop";
 import Bills from "./sections/bills";
+import Safety from "./sections/safety";
 import Questions from "./sections/questions";
 import Close from "./sections/close";
 import { WaitlistProvider } from "./waitlist";
@@ -15,8 +15,10 @@ import { useEngagementTime, useSectionTracking } from "./analytics/use-analytics
 
 /**
  * The Trafast website, from the "Trafast Site" design. One sign-up, one number
- * typed once: the close has the form open, and every other button opens the
- * same form where it stands. Nothing sends people back up the page.
+ * typed once: the hero and the close have the form open, and the buttons in
+ * between open the same form where they stand. Nothing sends people back up
+ * the page. Two signs run through it: a coin goes straight to someone near you
+ * and needs no network; a paper plane goes to a bank or a biller and does.
  */
 export default function LandingPage() {
   useEffect(() => {
@@ -32,9 +34,9 @@ export default function LandingPage() {
         <Hero />
         <Moment />
         <Answer />
-        <Safety />
         <Shop />
         <Bills />
+        <Safety />
         <Questions />
         <Close />
       </main>

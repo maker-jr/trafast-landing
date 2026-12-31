@@ -1,32 +1,47 @@
-import { clamp01, useRunProgress } from "../use-scroll";
+import type { CSSProperties } from "react";
+import { clamp01, useNudge, useRunProgress } from "../use-scroll";
 import { Say, latest } from "./lines";
 
+const ART = "/assets/start/";
+
+/** People arrive while you wait: where they stand, their cloth, when they come, their sway. */
+const QUEUE: [number, string, number, number][] = [
+  [1, "scales", 0.17, 0.2],
+  [-1, "cap", 0.24, 1.3],
+  [2, "indigo", 0.31, 2.2],
+  [-2, "batik", 0.38, 0.9],
+];
+
 /**
- * The problem, told in the room it happens in: the buyer on one side, the
- * seller on the other, the transfer between them. The visitor's own scroll
- * pushes the ring round. It nearly closes, fails, and the money is gone anyway.
+ * The problem, in the hero's own world: your phone below, Mama Nkechi's above,
+ * and one coin that leaves and never lands. It turns in the air like the loader
+ * everybody knows, the minutes count up either side of it, and the queue behind
+ * you grows. Then it fails, the colour goes, the debit slip comes out of your
+ * phone all the same, and the coin is with neither of you. The way out is the
+ * coin itself: it turns over, and the other side is Trafast. Scroll drives it.
  */
 export default function Moment() {
   const [run, p] = useRunProgress();
+  const nudge = useNudge(run, p < 0.86);
   const seg = (a: number, b: number) => clamp01((p - a) / (b - a));
 
   const failed = p >= 0.52;
   const debited = p >= 0.6;
-  // It races to a third, crawls to nearly done, and never gets there.
-  const full = failed ? 0.03 : 0.04 + 0.5 * seg(0, 0.14) + 0.42 * seg(0.14, 0.48);
   const secs = Math.round(4 + 176 * seg(0, 0.5));
-  const clock = Math.floor(secs / 60) + ":" + String(secs % 60).padStart(2, "0");
   const you = latest(p, [
-    [0.02, "I dey send am."],
+    [0.085, "I dey send am."],
     [0.33, "Kai! Which kind network be dis?"],
     [0.63, "E don debit me o!"],
   ]);
   const her = latest(p, [
     [0.17, "People dey wait."],
-    [0.75, "Money never enter."],
+    [0.71, "Money never enter."],
   ]);
-  const grow = seg(0.86, 0.94);
-  const ended = p >= 0.915;
+  const grow = seg(0.875, 0.945);
+  const ended = p >= 0.925;
+
+  const clockStyle = { opacity: !failed && p > 0.05 ? 1 : 0, color: secs >= 120 ? "#F09A72" : "#FBF8F2" };
+  const lineO = failed ? 0 : 1;
 
   return (
     <section className="tm" id="moment">
@@ -36,44 +51,80 @@ export default function Moment() {
         this moment.
       </h2>
       <div className="tm-run" ref={run}>
-        <div className="tm-pin">
+        <div
+          className="tm-pin"
+          data-fail={failed && p < 0.83 ? "1" : "0"}
+          style={
+            {
+              "--c": String(Math.round((1 - Math.pow(1 - seg(0.015, 0.1), 3)) * 1000) / 1000),
+              // It spins slower and slower, as they do.
+              "--sp": (0.9 + 1.1 * seg(0.1, 0.5)).toFixed(1) + "s",
+            } as CSSProperties
+          }
+        >
+          <div className="tm-top" aria-hidden="true">
+            <img loading="lazy" src={`${ART}row-batik-down.webp`} alt="" />
+          </div>
+          {QUEUE.map(([i, cloth, at, sway]) => (
+            <div
+              key={i}
+              className="tm-q"
+              data-line="1"
+              aria-hidden="true"
+              data-in={p >= at ? "1" : "0"}
+              data-talk={i === 1 && nudge.talk ? "1" : "0"}
+              style={{ "--i": String(i), "--w": sway + "s", "--up": nudge.up + "px" } as CSSProperties}
+            >
+              <img loading="lazy" src={`${ART}row-${cloth}-up.webp`} alt="" />
+              {i === 1 && (
+                <div className="tm-talk">
+                  <p>
+                    <span>{failed ? "Keep scrolling." : "Abeg,"}</span>{" "}
+                    <span>{failed ? "E go better." : "keep scrolling."}</span>
+                  </p>
+                  <i>
+                    <b />
+                  </i>
+                </div>
+              )}
+            </div>
+          ))}
+          <div className="tm-q" data-in="1" aria-hidden="true">
+            <img loading="lazy" src={`${ART}row-woven-up.webp`} alt="" />
+          </div>
+          <div className="tm-t" data-m="1" aria-hidden="true" style={clockStyle}>
+            {Math.floor(secs / 60)}
+          </div>
+          <div className="tm-t" data-s="1" aria-hidden="true" style={clockStyle}>
+            {String(secs % 60).padStart(2, "0")}
+          </div>
+          <div className="tm-in" style={{ opacity: p >= 0.05 ? 1 : 0 }}>
+            <span>
+              <div className="tm-to">₦4,500 to Mama Nkechi</div>
+              <div className="tm-st" style={{ color: failed ? "#F09A72" : "#CFC4B6" }}>
+                {failed ? "Transaction failed" : "Processing…"}
+              </div>
+            </span>
+          </div>
           <Say who="You" lines={you} className="tm-say tm-you" />
           <Say who="Mama Nkechi" lines={her} className="tm-say tm-her" />
-          <div className="tm-ring">
-            <svg className="tm-arc" viewBox="0 0 100 100" aria-hidden="true">
-              <circle cx="50" cy="50" r="48" stroke="rgba(251,248,242,0.12)" />
-              <circle
-                className="tm-go"
-                cx="50"
-                cy="50"
-                r="48"
-                stroke={failed ? "#D9764A" : "#FBF8F2"}
-                strokeDasharray="301.6"
-                strokeDashoffset={Math.round(301.6 * (1 - full) * 10) / 10}
-              />
-            </svg>
-            <div className="tm-in">
-              <div className="tm-to">Transfer to Mama Nkechi</div>
-              <div className="tm-amt">
-                <span style={{ marginRight: "0.07em" }}>₦</span>4,500
-              </div>
-              <div className="tm-st" style={{ color: failed ? "#F09A72" : "#CFC4B6" }}>
-                {failed ? "Transaction failed" : "Processing… " + clock}
-              </div>
-            </div>
-          </div>
-          <div
-            className="tm-debit"
-            style={{
-              opacity: debited ? 1 : 0,
-              transform: `translate(-50%, ${debited ? "var(--deb, 118px)" : "-60vh"})`,
-            }}
-          >
-            <span>
+          <div className="tm-gap" style={{ overflow: p >= 0.82 ? "visible" : "hidden" }}>
+            <span className="tm-will" aria-hidden="true" style={{ opacity: lineO }} />
+            <span className="tm-was" aria-hidden="true" style={{ opacity: lineO }} />
+            <div className="tm-slip" data-in={debited && p < 0.82 ? "1" : "0"}>
               <b>Debit alert</b>
+              <strong>−₦4,500</strong>
               <i>Your bank, just now</i>
-            </span>
-            <strong>−₦4,500</strong>
+            </div>
+            {/* Then it lies dead. Then it turns over. */}
+            <span
+              className="tm-coin"
+              aria-hidden="true"
+              data-go={!failed ? "1" : "0"}
+              data-dead={failed && p < 0.82 ? "1" : "0"}
+              data-end={p >= 0.915 ? "1" : "0"}
+              data-n={String(Math.round(18 * seg(0.82, 0.88)))}
+            />
           </div>
           <div
             className="tm-flood"
@@ -83,8 +134,14 @@ export default function Moment() {
             className="tm-end"
             style={{ opacity: ended ? 1 : 0, transform: ended ? "none" : "translateY(24px)" }}
           >
-            We built Trafast
-            <br /> for this.
+            <span>
+              That’s why
+              <br /> we built Trafast.
+              <small>
+                <span>So you can pay someone near you,</span>{" "}
+                <span>even where there’s no network.</span>
+              </small>
+            </span>
           </div>
         </div>
       </div>

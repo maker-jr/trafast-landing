@@ -4,15 +4,15 @@ import { track } from "./analytics/analytics";
 import type { FormEvent, ReactNode, RefObject } from "react";
 
 /**
- * One sign-up for the whole page, and one number typed once. Every button opens
- * the phone field where it stands; one field is open at a time, and whatever
- * was typed carries over. The close has its field open from the start.
+ * One sign-up for the whole page, and one number typed once. The hero and the
+ * close have the field open from the start; the buttons in between open the
+ * same field where they stand. Whatever was typed carries over.
  */
 
 /** The buttons that open a field in place. */
-export type Slot = "hero" | "counter" | "till";
+export type Slot = "counter" | "till";
 /** Everywhere a number can be sent from. */
-export type Source = Slot | "end";
+export type Source = "hero" | Slot | "end";
 
 type Step = "closed" | "asking" | "pending" | "joined";
 
@@ -76,7 +76,6 @@ function useWaitlistState() {
   const openedAt = useRef(Date.now());
 
   const fields: Record<Slot, RefObject<HTMLInputElement | null>> = {
-    hero: useRef<HTMLInputElement>(null),
     counter: useRef<HTMLInputElement>(null),
     till: useRef<HTMLInputElement>(null),
   };
@@ -174,9 +173,11 @@ const JOINED = "You’re on the list. We’ll text you when it’s live.";
 export function PhoneForm({
   from,
   inputRef,
+  placeholder = "803 000 0000",
 }: {
   from: Source;
   inputRef?: RefObject<HTMLInputElement | null>;
+  placeholder?: string;
 }) {
   const w = useWaitlist();
   return (
@@ -188,7 +189,7 @@ export function PhoneForm({
         inputMode="numeric"
         autoComplete="tel-national"
         aria-label="Your phone number"
-        placeholder="803 000 0000"
+        placeholder={placeholder}
         value={w.phone}
         onChange={(e) => w.type(e.target.value)}
       />

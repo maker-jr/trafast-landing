@@ -28,10 +28,9 @@ export type TrackedSection =
 
 export type AnalyticsEvent =
   | { name: "section_reached"; props: { section: TrackedSection } }
-  | { name: "waitlist_opened"; props: { trigger: "hero" | "counter" | "till" } }
+  | { name: "waitlist_opened"; props: { trigger: "counter" | "till" } }
   | { name: "waitlist_submitted"; props: { from: "hero" | "counter" | "till" | "end" } }
   | { name: "waitlist_failed"; props: { reason: "network" | "validation" | "server" } }
-  | { name: "bill_card_opened"; props: { card: "bank" | "light" | "air" | "tv" } }
   | { name: "engaged_time"; props: { seconds: number } };
 
 /**

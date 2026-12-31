@@ -1,17 +1,21 @@
 import { Link } from "react-router-dom";
+import type { CSSProperties } from "react";
 import { Joined, PhoneForm, useWaitlist } from "../waitlist";
 
-/** The close: the same form as the hero, already open. */
+const CROWD = ["cap", "indigo", "woven", "scales", "batik"];
+
+/**
+ * The last word, and the first screen's people again. The network is gone, and
+ * the coin is still going from phone to phone. Join, and they all jump.
+ */
 export default function Close() {
   const w = useWaitlist();
   return (
-    <section className="tz" id="join">
+    <section className="tz" id="join" data-joined={w.joined ? "1" : "0"}>
       <h2>
-        The network
+        Bad network?
         <br />
-        will go again.
-        <br />
-        Be ready.
+        Pay anyway.
       </h2>
       {w.joined ? (
         <Joined />
@@ -23,6 +27,27 @@ export default function Close() {
       )}
       <div className="th-say" role="status">
         {w.sayAt("end")}
+      </div>
+      <div
+        className="tz-row"
+        role="img"
+        aria-label="Five phones in five Nigerian cloths, passing one gold coin between them"
+      >
+        {CROWD.map((c, o) => (
+          <div
+            key={c}
+            className="tz-p"
+            data-i={o - 2}
+            style={{ "--i": o - 2, "--o": o } as CSSProperties}
+          >
+            <img loading="lazy" src={`/assets/start/row-${c}-up.webp`} alt="" />
+          </div>
+        ))}
+        <div className="tz-sky">
+          <span className="tz-x">
+            <b />
+          </span>
+        </div>
       </div>
       <footer className="tz-foot">
         <span>Trafast is made by Paumate Labs Ltd, Abuja.</span>
