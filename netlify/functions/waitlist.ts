@@ -53,7 +53,7 @@ function nationalNumber(input: string): string | null {
   return /^[789]\d{9}$/.test(digits) ? digits : null;
 }
 
-const SOURCES = ["hero", "counter", "till", "end"] as const;
+const SOURCES = ["hero", "counter", "till", "check", "end"] as const;
 type Source = (typeof SOURCES)[number];
 
 const GENERIC_FAILURE =

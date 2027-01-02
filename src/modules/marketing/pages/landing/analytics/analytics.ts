@@ -28,8 +28,8 @@ export type TrackedSection =
 
 export type AnalyticsEvent =
   | { name: "section_reached"; props: { section: TrackedSection } }
-  | { name: "waitlist_opened"; props: { trigger: "counter" | "till" } }
-  | { name: "waitlist_submitted"; props: { from: "hero" | "counter" | "till" | "end" } }
+  | { name: "waitlist_opened"; props: { trigger: "counter" | "till" | "check" } }
+  | { name: "waitlist_submitted"; props: { from: "hero" | "counter" | "till" | "check" | "end" } }
   | { name: "waitlist_failed"; props: { reason: "network" | "validation" | "server" } }
   | { name: "engaged_time"; props: { seconds: number } };
 

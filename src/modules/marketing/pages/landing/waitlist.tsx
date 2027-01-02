@@ -9,8 +9,8 @@ import type { FormEvent, ReactNode, RefObject } from "react";
  * same field where they stand. Whatever was typed carries over.
  */
 
-/** The buttons that open a field in place. */
-export type Slot = "counter" | "till";
+/** The buttons that open a field in place. "check" is on the receipt check page. */
+export type Slot = "counter" | "till" | "check";
 /** Everywhere a number can be sent from. */
 export type Source = "hero" | Slot | "end";
 
@@ -78,6 +78,7 @@ function useWaitlistState() {
   const fields: Record<Slot, RefObject<HTMLInputElement | null>> = {
     counter: useRef<HTMLInputElement>(null),
     till: useRef<HTMLInputElement>(null),
+    check: useRef<HTMLInputElement>(null),
   };
 
   /**
@@ -174,14 +175,16 @@ export function PhoneForm({
   from,
   inputRef,
   placeholder = "803 000 0000",
+  className = "th-form",
 }: {
   from: Source;
   inputRef?: RefObject<HTMLInputElement | null>;
   placeholder?: string;
+  className?: string;
 }) {
   const w = useWaitlist();
   return (
-    <form className="th-form" onSubmit={(e) => w.submit(e, from)} noValidate>
+    <form className={className} onSubmit={(e) => w.submit(e, from)} noValidate>
       <span>+234</span>
       <input
         ref={inputRef}
