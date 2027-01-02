@@ -5,6 +5,20 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# The receipt check. Out of search engines, and its address, which holds the
+# receipt's code, is never told to another site.
+[[headers]]
+  for = "/check"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Referrer-Policy = "no-referrer"
+
+[[headers]]
+  for = "/check/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Referrer-Policy = "no-referrer"
+
 # Single-page app fallback. Netlify resolves function routes (declared via
 # `config.path` in netlify/functions/*) before redirects, so /api/waitlist is
 # not swallowed by this rule.
